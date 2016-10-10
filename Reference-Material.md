@@ -39,6 +39,9 @@
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
+# Jetson TX1
+* [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
+
 # Glossary of Terms
 * Jetson TX1: http://elinux.org/Jetson_TX1
  * Components
