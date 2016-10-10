@@ -1,49 +1,49 @@
 # Satellite Concepts & More!
 * Attitude
-** Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
-** Determines direction a satellite’s instruments face
-** Stabilizing a satellite == attitude control
-** http://satellites.spacesim.org/english/anatomy/attitude/index.html
+ * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
+ * Determines direction a satellite’s instruments face
+ * Stabilizing a satellite == attitude control
+ * http://satellites.spacesim.org/english/anatomy/attitude/index.html
 * Quaternions
-** Math thing
-** Useful for spacecraft attitude representation
-** http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
+ * Math thing
+ * Useful for spacecraft attitude representation
+ * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
 
 # Computer Vision & Image Processing
 * Overview of OpenCV
-** Written in optimized C/C++
-** Takes advantage of hardware acceleration
-** Interfaces: C++, C, Python, Java
+ * Written in optimized C/C++
+ * Takes advantage of hardware acceleration
+ * Interfaces: C++, C, Python, Java
 * Feature Recognition
-** SIFT
-** SURF
+ * SIFT
+ * SURF
 * Recognizing Simple, Geometric Shapes
-** http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
-** http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
+ * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
+ * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
 * GPU-Accelerated OpenCV
-** http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
+ * http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
 * Marker Detection
 * http://drops.dagstuhl.de/opus/volltexte/2011/3095/pdf/6.pdf
-** “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
-** “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
-** Marker Candidate Detection - achieved by “image binarization by thresholding or edge detection”
-** Need to account for occlusion (partial blockage in image of interested shape)
-** Marker Identification
-*** Uniform content access - function f:MrefMhypnecessary, where Mref is the 2D reference layout, Mhyp is the hypothetical/candidate marker, and f is a mapping from Mref to Mhyp
-**** Homography for squares, contour comparison for circles
-**** Based on correlation
-*** Digital codes - binary digits read from the marker content that contain an ID
-*** Topological region adjacency graph combines marker candidate detection and identification
-** Need to know camera intrinsic data matrix K
-** “Digital method based marker processing algorithms have been shown to be most reliable”
+ * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
+ * “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
+ * Marker Candidate Detection - achieved by “image binarization by thresholding or edge detection”
+ * Need to account for occlusion (partial blockage in image of interested shape)
+ * Marker Identification
+  * Uniform content access - function f:MrefMhypnecessary, where Mref is the 2D reference layout, Mhyp is the hypothetical/candidate marker, and f is a mapping from Mref to Mhyp
+   * Homography for squares, contour comparison for circles
+   * Based on correlation
+  * Digital codes - binary digits read from the marker content that contain an ID
+  * Topological region adjacency graph combines marker candidate detection and identification
+ * Need to know camera intrinsic data matrix K
+ * “Digital method based marker processing algorithms have been shown to be most reliable”
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
 # Glossary of Terms
 * Jetson TX1: http://elinux.org/Jetson_TX1
-* Components:
-* Constraints and Dependencies:
-* CUDA 7 Support
-* Now we have CUDA 8 support and Deep Learning Interfaces/libraries :)
-* https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
-* https://developer.nvidia.com/embedded/jetpack
+ * Components
+ * Constraints and Dependencies
+ * CUDA 7 Support
+ * Now we have CUDA 8 support and Deep Learning Interfaces/libraries :)
+ * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
+ * https://developer.nvidia.com/embedded/jetpack
