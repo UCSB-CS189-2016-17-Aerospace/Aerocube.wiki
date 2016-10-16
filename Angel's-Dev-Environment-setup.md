@@ -1,5 +1,5 @@
 # Troubleshooting
-## Resolve wifi-driver card issue on Ubuntu 14.04.5 Trusty Tahr
+## Resolve wifi-driver card issue on 64-bit Ubuntu 14.04.5 Trusty Tahr
 Resolve Wifi driver incompatibility issues with Asus-z97 pro
 USB: Tether a USB for internet connectivity or an ethernet cable.
 
