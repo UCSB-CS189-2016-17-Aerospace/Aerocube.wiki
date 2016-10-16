@@ -32,10 +32,9 @@ $ lspci -vnn | grep -i VGA -A 12
 
 ```
 # Follow graphic installation requirements from:
-
+# http://www.howtogeek.com/242045/how-to-get-the-latest-nvidia-amd-or-intel-graphics-drivers-on-ubuntu/
 sudo apt-get install build-essential
 
-# http://www.howtogeek.com/242045/how-to-get-the-latest-nvidia-amd-or-intel-graphics-drivers-on-ubuntu/
 # This requires installing the nvidia-drivers package
 # Drivers can be simply changed by using the 'Additional Drivers' tool from the Ubuntu Applications menu.
 # To see your current driver, select 'About your computer' on the top-right corner.
