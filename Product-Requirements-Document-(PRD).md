@@ -18,10 +18,10 @@ Picosatellites require the positional information and attitude of neighboring pi
 ### User Interaction/Experience ###
 
 ## Requirements (Functional & Non-Functional) ##
-    -Given an Image it must scan for an AeroCube. If found calculate attitude and position.
-    -It needs to be able to distinguish each AeroCube from the others in its formation 
-    -Has a web-app interface to help with testing and monitoring
-    -It needs to be able to scan an image in under 4 seconds
+    Given an Image it must scan for an AeroCube. If found calculate attitude and position.
+    It needs to be able to distinguish each AeroCube from the others in its formation 
+    Has a web-app interface to help with testing and monitoring
+    It needs to be able to scan an image in under 4 seconds
 
 ### User Stories / Use Cases ###
 ### Prototyping Code ###
