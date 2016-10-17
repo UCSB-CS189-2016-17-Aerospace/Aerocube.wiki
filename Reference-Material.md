@@ -24,14 +24,14 @@
  * http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
 * Marker Detection
 * http://drops.dagstuhl.de/opus/volltexte/2011/3095/pdf/6.pdf
- * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
- * “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
- * Marker Candidate Detection - achieved by “image binarization by thresholding or edge detection”
- * Need to account for occlusion (partial blockage in image of interested shape)
- * Marker Identification
-  * Uniform content access - function f:MrefMhypnecessary, where Mref is the 2D reference layout, Mhyp is the hypothetical/candidate marker, and f is a mapping from Mref to Mhyp
-   * Homography for squares, contour comparison for circles
-   * Based on correlation
+   * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
+   * “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
+   * Marker Candidate Detection - achieved by “image binarization by thresholding or edge detection”
+   * Need to account for occlusion (partial blockage in image of interested shape)
+   * Marker Identification
+      * Uniform content access - function f:MrefMhypnecessary, where Mref is the 2D reference layout, Mhyp is the hypothetical/candidate marker, and f is a mapping from Mref to Mhyp
+      * Homography for squares, contour comparison for circles
+      * Based on correlation
   * Digital codes - binary digits read from the marker content that contain an ID
   * Topological region adjacency graph combines marker candidate detection and identification
  * Need to know camera intrinsic data matrix K
