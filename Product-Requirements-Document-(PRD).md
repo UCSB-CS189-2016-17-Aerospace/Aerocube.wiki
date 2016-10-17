@@ -12,6 +12,7 @@ Picosatellites require the positional information and attitude of neighboring pi
 ### Technical Goals/Objectives ###
 
 ### Assumptions ###
+   On-board camera will be able to take clear pictures.
 
 ## System Architecture Overview ##
 ### High-Level Diagram ###
