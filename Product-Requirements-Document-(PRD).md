@@ -25,6 +25,9 @@ Picosatellites require the positional information and attitude of neighboring pi
     It needs to be able to scan an image in under 4 seconds
 
 ### User Stories / Use Cases ###
+    As a user I want to see what the AeroCube has scanned from the image so I can check if it is actually an AeroCube.
+    As a user I want to be able to check the web app and see relative attitudes and positions of other AeroCubes to see if they are in position.
+    
 ### Prototyping Code ###
 ### Tests ###
 ### Metrics ###
