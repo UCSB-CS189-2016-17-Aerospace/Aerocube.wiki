@@ -31,7 +31,9 @@ As a user I want to be able to check the web app and see relative attitudes and 
 ### Prototyping Code ###
 ### Tests ###
 ### Metrics ###
-
+Speed: pictures per second. <br />
+Attitude accuracy: degrees from actual axis. <br />
+search Accuracy: percent of correctly finding AeroCube in image. <br />
 ## System Models: Contexts, Sequences, Behavioral/UML, State ##
 
 ## Appendices ##
