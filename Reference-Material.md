@@ -42,6 +42,10 @@
 # Jetson TX1
 * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
 
+# CUDA Programming 
+* [CUDA Parallell Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
+* [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
+
 # Glossary of Terms
 * Jetson TX1: http://elinux.org/Jetson_TX1
  * Components
