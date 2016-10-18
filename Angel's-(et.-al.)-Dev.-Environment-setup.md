@@ -96,3 +96,12 @@ sudo apt-get install cuda
 # If there are problems download the dependencies and upgrade packages
 # After cuda is installed, run JetPack again.
 ```
+
+## Components / "Common Packages" for Standalone Host (or Otherwise)
+* Tegra Graphics Debugger
+* Tegra System Profiler
+* VisionWorks
+* OpenCV4Tegra on Ubuntu
+* GameWorks Samples
+* Documentation
+* CUDA Toolkit for Ubuntu 14.04
