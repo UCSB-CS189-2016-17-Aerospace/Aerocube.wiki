@@ -1,11 +1,18 @@
-# Glossary of Terms
-* Jetson TX1: http://elinux.org/Jetson_TX1
- * Components
- * Constraints and Dependencies
- * CUDA 7 Support
- * Now we have CUDA 8 support and Deep Learning Interfaces/libraries :)
- * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
- * https://developer.nvidia.com/embedded/jetpack
+# Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
+
+# Jetpack
+
+# Jetson TX1
+* Embedded system-on-module (SoM) useful for computer vision, deep learning
+* Deployable on Aerospace Picosatellites
+* Supported technologies
+   * CUDA 7 and CUDA 8
+   * Deep Learning interfaces/libraries
+* Reference links
+   * http://elinux.org/Jetson_TX1
+   * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
+   * https://developer.nvidia.com/embedded/jetpack
+   * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
 
 # Satellite Concepts & More!
 * Attitude
@@ -48,9 +55,6 @@
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
-# Jetson TX1
-* [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
-
 # CUDA Programming 
-* [CUDA Parallell Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
+* [CUDA Parallel Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
