@@ -3,17 +3,17 @@
 
 # Computer Vision & Image Processing
 * Overview of OpenCV
- * Written in optimized C/C++
- * Takes advantage of hardware acceleration
- * Interfaces: C++, C, Python, Java
+   * Written in optimized C/C++
+   * Takes advantage of hardware acceleration
+   * Interfaces: C++, C, Python, Java
 * Feature Recognition
- * SIFT
- * SURF
+   * SIFT
+   * SURF
 * Recognizing Simple, Geometric Shapes
- * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
- * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
+   * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
+   * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
 * GPU-Accelerated OpenCV
- * http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
+   * http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
 * Marker Detection
 * http://drops.dagstuhl.de/opus/volltexte/2011/3095/pdf/6.pdf
    * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
@@ -24,10 +24,10 @@
       * Uniform content access - function f:MrefMhypnecessary, where Mref is the 2D reference layout, Mhyp is the hypothetical/candidate marker, and f is a mapping from Mref to Mhyp
       * Homography for squares, contour comparison for circles
       * Based on correlation
-  * Digital codes - binary digits read from the marker content that contain an ID
-  * Topological region adjacency graph combines marker candidate detection and identification
- * Need to know camera intrinsic data matrix K
- * “Digital method based marker processing algorithms have been shown to be most reliable”
+   * Digital codes - binary digits read from the marker content that contain an ID
+   * Topological region adjacency graph combines marker candidate detection and identification
+   * Need to know camera intrinsic data matrix K
+   * “Digital method based marker processing algorithms have been shown to be most reliable”
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
@@ -64,4 +64,7 @@
  * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
 
 # Test-Driven Development & Testing Strategies
+* Image Processing
+   * Using concrete data (integration-data practice) for some unit-testing: http://programmers.stackexchange.com/questions/166517/how-to-unit-test-image-processing-code
+   * [QA in OpenCV](http://code.opencv.org/projects/opencv/wiki/QA_in_OpenCV) for C++ uses [GoogleTest](https://github.com/google/googletest)
 * http://stackoverflow.com/questions/1283147/is-it-possibile-to-use-tdd-with-image-processing-algorithms
