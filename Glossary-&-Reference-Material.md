@@ -66,6 +66,7 @@
 # Test-Driven Development & Testing Strategies
 * Image Processing
    * Using concrete data (integration-data practice) for some unit-testing: http://programmers.stackexchange.com/questions/166517/how-to-unit-test-image-processing-code
+   * Tips on unit-testing images: http://programmers.stackexchange.com/questions/150688/how-would-you-unit-test-or-perform-the-most-effective-automated-testing-on-graph
    * [QA in OpenCV](http://code.opencv.org/projects/opencv/wiki/QA_in_OpenCV) for C++ uses [GoogleTest](https://github.com/google/googletest)
       * Each module separated into opencv_test_\<MODULE_NAME\> and opencv_perf_\<MODULE_NAME\>
 * http://stackoverflow.com/questions/1283147/is-it-possibile-to-use-tdd-with-image-processing-algorithms
