@@ -42,3 +42,7 @@ search Accuracy: percent of correctly finding AeroCube in image. <br />
 ## System Models: Contexts, Sequences, Behavioral/UML, State ##
 
 ## Appendices ##
+### Technologies Employed ###
+* Firebase
+* Flask server
+* Chilitags
