@@ -1,3 +1,12 @@
+# Glossary of Terms
+* Jetson TX1: http://elinux.org/Jetson_TX1
+ * Components
+ * Constraints and Dependencies
+ * CUDA 7 Support
+ * Now we have CUDA 8 support and Deep Learning Interfaces/libraries :)
+ * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
+ * https://developer.nvidia.com/embedded/jetpack
+
 # Satellite Concepts & More!
 * Attitude
  * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
@@ -45,12 +54,3 @@
 # CUDA Programming 
 * [CUDA Parallell Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
-
-# Glossary of Terms
-* Jetson TX1: http://elinux.org/Jetson_TX1
- * Components
- * Constraints and Dependencies
- * CUDA 7 Support
- * Now we have CUDA 8 support and Deep Learning Interfaces/libraries :)
- * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
- * https://developer.nvidia.com/embedded/jetpack
