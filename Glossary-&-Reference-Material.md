@@ -62,3 +62,6 @@
  * Math thing
  * Useful for spacecraft attitude representation
  * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
+
+# Test-Driven Development & Testing Strategies
+* http://stackoverflow.com/questions/1283147/is-it-possibile-to-use-tdd-with-image-processing-algorithms
