@@ -1,29 +1,5 @@
 # Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
-
-# Jetpack
-
-# Jetson TX1
-* Embedded system-on-module (SoM) useful for computer vision, deep learning
-* Deployable on Aerospace Picosatellites
-* Supported technologies
-   * CUDA 7 and CUDA 8
-   * Deep Learning interfaces/libraries
-* Reference links
-   * http://elinux.org/Jetson_TX1
-   * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
-   * https://developer.nvidia.com/embedded/jetpack
-   * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
-
-# Satellite Concepts & More!
-* Attitude
- * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
- * Determines direction a satellite’s instruments face
- * Stabilizing a satellite == attitude control
- * http://satellites.spacesim.org/english/anatomy/attitude/index.html
-* Quaternions
- * Math thing
- * Useful for spacecraft attitude representation
- * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
+* [Aerospace PicoSat NASA Presentation](https://www.nasa.gov/sites/default/files/files/D_Hinkley-Aerospace_PICOSAT_Capability_Status_2014.pdf)
 
 # Computer Vision & Image Processing
 * Overview of OpenCV
@@ -55,6 +31,34 @@
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
-# CUDA Programming 
+# GPU Programming / CUDA Programming
 * [CUDA Parallel Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
+
+# JetPack
+* Bundle installer for software tools required for Jetson
+* JetPack for L4t == Jetson Development Pack
+* https://developer.nvidia.com/embedded/jetpack
+
+# Jetson TX1
+* Embedded system-on-module (SoM) useful for computer vision, deep learning
+* Deployable on Aerospace Picosatellites
+* Supported technologies
+   * CUDA 7 and CUDA 8
+   * Deep Learning interfaces/libraries
+* Reference links
+   * http://elinux.org/Jetson_TX1
+   * https://devblogs.nvidia.com/parallelforall/jetpack-doubles-jetson-tx1-deep-learning-inference/
+   * https://developer.nvidia.com/embedded/jetpack
+   * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
+
+# Satellite Concepts & More!
+* Attitude
+ * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
+ * Determines direction a satellite’s instruments face
+ * Stabilizing a satellite == attitude control
+ * http://satellites.spacesim.org/english/anatomy/attitude/index.html
+* Quaternions
+ * Math thing
+ * Useful for spacecraft attitude representation
+ * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
