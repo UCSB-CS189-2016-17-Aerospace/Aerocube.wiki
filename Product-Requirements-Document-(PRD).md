@@ -31,7 +31,9 @@ Picosatellites require the positional information and attitude of neighboring pi
 * As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan
 * As an operator, I want to use the web-app to access a backlog so that I can view a more verbose, detailed output of the Aerocube’s activity
 * As an operator, authenticate to the web-app to be able to access information and modify settings
-* As an operator, able use the web-app to visualize statistics via graphs, charts, etc.
+* As an operator, be able to use the web-app to visualize statistics via graphs, charts, etc.
+* As an operator, be able to send image to jetson via the web-app
+
     
 ### Prototyping Code ###
 ### Tests ###
