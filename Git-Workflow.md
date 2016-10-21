@@ -1,5 +1,3 @@
-
-# Git Workflow
 _Version 0.1_
 
 ## Keep Develop up to date
