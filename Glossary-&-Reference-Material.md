@@ -1,13 +1,15 @@
-# _Style Guide_
+# _Style Guide / Glossary_
 * **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat (generic term for small satellites weighing 0.1 to 1 kg), CubeSat (standard form-factor picosatellite)
 * **Pose Estimation** - i.e., attitude; the measure of a combination of position and orientation; not to be confused with position estimation
 * **Position Estimation** - not to be confused with pose estimation (see above)
 * **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
 
-# Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
+# _Reference Material_
+
+## Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
 * [Aerospace PicoSat NASA Presentation](https://www.nasa.gov/sites/default/files/files/D_Hinkley-Aerospace_PICOSAT_Capability_Status_2014.pdf)
 
-# Computer Vision & Image Processing
+## Computer Vision & Image Processing
 * Overview of OpenCV
    * Written in optimized C/C++
    * Takes advantage of hardware acceleration
@@ -40,16 +42,16 @@
 * https://www.cl.cam.ac.uk/~acr31/pubs/rice-fundamental.pdf
 * http://campar.in.tum.de/twiki/pub/ISMAR/IarAbstractARTag/IarDetailsFialaSlides.pdf
 
-# GPU Programming / CUDA Programming
+## GPU Programming / CUDA Programming
 * [CUDA Parallel Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
 
-# JetPack
+## JetPack
 * Bundle installer for software tools required for Jetson
 * JetPack for L4t == Jetson Development Pack
 * https://developer.nvidia.com/embedded/jetpack
 
-# Jetson TX1
+## Jetson TX1
 * Embedded system-on-module (SoM) useful for computer vision, deep learning
 * Deployable on Aerospace Picosatellites
 * Supported technologies
@@ -61,7 +63,7 @@
    * https://developer.nvidia.com/embedded/jetpack
    * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
 
-# Satellite Concepts & More!
+## Satellite Concepts & More!
 * Attitude / [Pose Estimation](https://en.wikipedia.org/wiki/Pose_(computer_vision))
  * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
  * Determines direction a satellite’s instruments face
@@ -72,7 +74,7 @@
  * Useful for spacecraft attitude representation
  * http://www.tu-berlin.de/fileadmin/fg169/miscellaneous/Quaternions.pdf
 
-# Test-Driven Development & Testing Strategies
+## Test-Driven Development & Testing Strategies
 * Image Processing
    * Using concrete data (integration-data practice) for some unit-testing: http://programmers.stackexchange.com/questions/166517/how-to-unit-test-image-processing-code
    * Tips on unit-testing images: http://programmers.stackexchange.com/questions/150688/how-would-you-unit-test-or-perform-the-most-effective-automated-testing-on-graph
