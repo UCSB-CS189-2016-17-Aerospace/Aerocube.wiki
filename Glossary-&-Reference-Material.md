@@ -16,7 +16,7 @@
       * Dependecies: OpenCV 2.4+, C++11
       * Tested on Ubuntu 14.04 64-bit
    * [ArUco Markers](http://www.uco.es/investiga/grupos/ava/node/26)
-      * (OpenCV Guide on ArUco)[http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html]
+      * [OpenCV Guide on ArUco](http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
 * http://drops.dagstuhl.de/opus/volltexte/2011/3095/pdf/6.pdf
    * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
    * “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
