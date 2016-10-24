@@ -16,6 +16,7 @@ Picosatellites require the positional information and attitude of neighboring pi
 
 ## System Architecture Overview ##
 ### High-Level Diagram ###
+[LucidChart Components Diagram](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
 ### User Interaction/Experience ###
 
 ## Requirements (Functional & Non-Functional) ##
