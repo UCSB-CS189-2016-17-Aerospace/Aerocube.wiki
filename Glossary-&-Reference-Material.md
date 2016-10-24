@@ -56,6 +56,7 @@ Glossary of brief descriptions for important terms used in this project that als
 ## GPU Programming / CUDA Programming
 * [CUDA Parallel Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
+* [Nvidia PyCUDA](https://developer.nvidia.com/pycuda)
 
 ## Jetson TX1
 * Supported technologies
