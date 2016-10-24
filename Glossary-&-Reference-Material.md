@@ -1,5 +1,7 @@
 # _Style Guide_
-* **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat, CubeSat
+* **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat (generic term for small satellites weighing 0.1 to 1 kg), CubeSat (standard form-factor picosatellite)
+* **Pose Estimation** - i.e., attitude; the measure of a combination of position and orientation; not to be confused with position estimation
+* **Position Estimation** - not to be confused with pose estimation (see above)
 * **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
 
 # Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
@@ -59,7 +61,7 @@
    * [Nvidia TX1 Forum](https://devtalk.nvidia.com/default/board/164/jetson-tx1/) 
 
 # Satellite Concepts & More!
-* Attitude
+* Attitude / [Pose Estimation](https://en.wikipedia.org/wiki/Pose_(computer_vision))
  * Position in space of a spacecraft or aircraft, measured by the angle the satellite makes with the object it is orbiting (usually the Earth)
  * Determines direction a satellite’s instruments face
  * Stabilizing a satellite == attitude control
