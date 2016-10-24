@@ -9,6 +9,13 @@ Glossary of brief descriptions for important terms used in this project that als
 * **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
 * **[Tegra](http://www.nvidia.com/object/tegra.html)** - mobile NVIDIA GPU
 
+## Coding Conventions
+* Commenting Functions
+   * Short description of what function achieves
+   * Important preconditions, postconditions
+   * List of parameters and descriptions
+   * Return value and description
+
 # _Reference Material_
 
 ## Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
