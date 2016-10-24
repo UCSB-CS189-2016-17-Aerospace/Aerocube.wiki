@@ -1,8 +1,13 @@
-# _Style Guide / Glossary_
+# _Glossary / Style Guide_
+Glossary of brief descriptions for important terms used in this project that also doubles as a style guide. Further documentation (both in code comments, other wiki pages, or elsewhere) should try to adhere to any style precedents set in this section.
 * **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat (generic term for small satellites weighing 0.1 to 1 kg), CubeSat (standard form-factor picosatellite)
-* **Pose Estimation** - i.e., attitude; the measure of a combination of position and orientation; not to be confused with position estimation
+* **Fiducial Marker** - object/marker in image used as a point of reference or a measure
+* **[JetPack L4T](https://developer.nvidia.com/embedded/jetpack)** - (a.k.a. Jetson Development Pack for Linux for Tegra) bundle installer for software tools required for Jetson
+* **[Jetson TX1](http://elinux.org/Jetson_TX1)** - embedded system-on-module (SoM) useful for computer vision, deep learning (deployable on AeroCubes)
+* **Pose Estimation** - (i.e., attitude) the measure of a combination of position and orientation; not to be confused with position estimation
 * **Position Estimation** - not to be confused with pose estimation (see above)
 * **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
+* **[Tegra](http://www.nvidia.com/object/tegra.html)** - mobile NVIDIA GPU
 
 # _Reference Material_
 
@@ -18,7 +23,6 @@
    * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
    * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
 * [OpenCV gpu Library](http://docs.opencv.org/2.4/modules/gpu/doc/gpu.html) - uses NVIDIA CUDA
-* **Fiducial Marker** - object/marker in image used as a point of reference or a measure
 * Marker Detection
    * [Chilitags](https://github.com/chili-epfl/chilitags) - Robust Fiducial Markers (for Augmented Reality, Robotics)
       * NASA is working on using CV for robotic refueling missions, so this should work
@@ -46,14 +50,7 @@
 * [CUDA Parallel Programming Udacity Course](https://developer.nvidia.com/udacity-cs344-intro-parallel-programming)
 * [Nvidia CUDA Education & Training ](https://developer.nvidia.com/cuda-education-training)
 
-## JetPack
-* Bundle installer for software tools required for Jetson
-* JetPack for L4t == Jetson Development Pack
-* https://developer.nvidia.com/embedded/jetpack
-
 ## Jetson TX1
-* Embedded system-on-module (SoM) useful for computer vision, deep learning
-* Deployable on Aerospace Picosatellites
 * Supported technologies
    * CUDA 7 and CUDA 8
    * Deep Learning interfaces/libraries
