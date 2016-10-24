@@ -1,3 +1,7 @@
+# _Style Guide_
+* **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat, CubeSat
+* **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
+
 # Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
 * [Aerospace PicoSat NASA Presentation](https://www.nasa.gov/sites/default/files/files/D_Hinkley-Aerospace_PICOSAT_Capability_Status_2014.pdf)
 
