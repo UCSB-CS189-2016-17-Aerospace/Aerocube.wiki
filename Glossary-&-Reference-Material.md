@@ -6,15 +6,17 @@
    * Written in optimized C/C++
    * Takes advantage of hardware acceleration
    * Interfaces: C++, C, Python, Java
-* Feature Recognition
-   * SIFT
-   * SURF
 * Recognizing Simple, Geometric Shapes
    * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
    * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
-* GPU-Accelerated OpenCV
-   * http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html
+* [GPU-Accelerated OpenCV](http://docs.opencv.org/2.4/modules/gpu/doc/image_processing.html)
 * Marker Detection
+   * [Chilitags](https://github.com/chili-epfl/chilitags) - Robust Fiducial Markers (for Augmented Reality, Robotics)
+      * NASA is working on using CV for robotic refueling missions, so this should work
+      * Dependecies: OpenCV 2.4+, C++11
+      * Tested on Ubuntu 14.04 64-bit
+   * [ArUco Markers](http://www.uco.es/investiga/grupos/ava/node/26)
+      * (OpenCV Guide on ArUco)[http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html]
 * http://drops.dagstuhl.de/opus/volltexte/2011/3095/pdf/6.pdf
    * “Markers placed in the environment provide easily detectable visual cues for indoor tracking [13], robot navigation [20], augmented reality ([8], [9], [23], [4] among others) and, in general, all applications where the relative pose between a camera and an object is required”
    * “Square tags carry a larger symbolic data payload than a circular tag of the same size, whereas circular tags offer better location and pose accuracy”
