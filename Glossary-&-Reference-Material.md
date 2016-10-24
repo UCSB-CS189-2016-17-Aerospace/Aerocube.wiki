@@ -16,6 +16,7 @@
    * http://www.pyimagesearch.com/2016/02/08/opencv-shape-detection/
    * http://stackoverflow.com/questions/11424002/how-to-detect-simple-geometric-shapes-using-opencv
 * [OpenCV gpu Library](http://docs.opencv.org/2.4/modules/gpu/doc/gpu.html) - uses NVIDIA CUDA
+* **Fiducial Marker** - object/marker in image used as a point of reference or a measure
 * Marker Detection
    * [Chilitags](https://github.com/chili-epfl/chilitags) - Robust Fiducial Markers (for Augmented Reality, Robotics)
       * NASA is working on using CV for robotic refueling missions, so this should work
