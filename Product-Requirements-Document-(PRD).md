@@ -8,7 +8,8 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 
 ## Introduction ##
 ### Problem Statement ###
-Picosatellites require the positional information and attitude of neighboring picosatellites to maintain their formation. Ideally, this information should be calculated on-board with low latency and resource consumption (particularly power for the picosatellite). Therefore, the proposed solution is to use the on-board camera and process photos to identify other picosatellites based on their markings. In addition, information such as pose estimation and attitude should also be able to be determined.
+Picosatellites require the positional information and attitude of neighboring picosatellites to maintain their formation. Ideally, this information should be calculated on-board with low latency and resource consumption (particularly power for the picosatellite). Therefore, the proposed solution is to use the on-board camera and process photos to identify other picosatellites based on their markings. In addition, information such as pose estimation and attitude should also be able to be determined.<br>  
+Fiducial Markers will be placed on each face of the CubeSats.  These Markers will contain information about the face and ID of the CubeSat they are on.  Using that information coupled with the rotation skew and size of the marker we will calculate the quaternion for the CubeSat.  
 ### Technical Goals/Objectives ###
 #### Base Goal ####
 We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image processor (IMP).  The IMP will search of the chilitags in the image and calculate pitch and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
