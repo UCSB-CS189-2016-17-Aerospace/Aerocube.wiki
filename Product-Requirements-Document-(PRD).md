@@ -14,6 +14,7 @@ Picosatellites require the positional information and attitude of neighboring pi
 We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image processor (IMP).  The IMP will search of the chilitags in the image and calculate pitch and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
 #### Stretch Goals ####
 * Apply TensorFlow machine learning to IMP to improve results
+
 ### Assumptions ###
    On-board camera will be able to take clear pictures.
 
