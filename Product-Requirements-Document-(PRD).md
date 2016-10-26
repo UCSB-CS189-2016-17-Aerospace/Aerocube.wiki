@@ -21,7 +21,7 @@ We plan to use a web application and flask server to simulate the picosatellites
 ### Background
 Picosatellites have not used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space to address power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measures.
 
-Computer Vision algorithms and Machine Learning algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. However, a Computer Vision algorithm and Machine Learning algorithm applied to the specific purpose of: estimating a picosatellites’ attitude and identifying picosatellites in a cluster (at low power consumption), has not been performed. Provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms. like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as a NVIDIA Jetson TX1. 
+Computer Vision algorithms and Machine Learning algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. However, a Computer Vision algorithm and Machine Learning algorithm applied to the specific purpose of estimating a picosatellite's attitude and identifying picosatellites in a cluster (at low power consumption), has not been performed. Provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms. like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as a NVIDIA Jetson TX1.
 
 Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%). Computer Vision algorithms have the problem of disbursing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identify features that can predict images based off pixel densities in a matrix. Having a human construct object classification algorithms using pixel density features is not intuitive for unique objects.
 
@@ -35,16 +35,27 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 ## System Architecture Overview ##   
 ### High-Level Diagram ###
 [LucidChart Components Diagram](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
-### User Interaction/Experience ###
+### Components ###
+**Image Processing** (ImP) - given image input, responsible for "scanning" the image and returning information about identified AeroCubes and their relative position and attitude
+**Controller** - instantiated whenever a scan occurs, and responsible for passing parameters to ImP as well as passing ImP's output back to whatever called it; additionally, also responsible for interacting with the database controller to persist the results
+**Database Controller** (DB Controller) - abstracts calls to the database for the controller
+**Server** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
+**Web App** - serves as a human-friendly, graphical interface to the scanning capabilities of the ImP; queries the database directly instead of going through the database controller
+### User Interaction/Experience
 
-## Requirements (Functional & Non-Functional) ##
-* Given an Image it must scan for an AeroCube. If found, calculate attitude and position.
-* It needs to be able to distinguish each AeroCube from the others in its formation.
-* Has a web-app interface to help with testing and monitoring.
-* It needs to be able to scan an image in under 4 seconds.
+## Requirements (Functional & Non-Functional)
+### Functional
+* Given an image, the program should be able to identify fiducial markers (placed on AeroCubes)
+* Having identified a fiducial marker, the program should be able to read the ID of the AeroCube encoded onto the marker
+* Having identified a fiducial marker, the program should be able to calculate attitude and position
+* Web app interface will allow for access to the image scanner, especially for testing and monitoring
+### Non-Functional
+* Program needs to be able to scan an image and compute information about identified fiducial markers in under 4 seconds
+* Image processing should be able to run under a defined threshold of power consumption
 
 ### User Stories / Use Cases ###
 * As an operator, I want to see what the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
+   * Acceptance case: ImP should be able to accept image input and return information about identified AeroCubes and their relative position and attitude
 * As an operator, I want to view the results of a scan as well as the image input to the scan so that I can visually compare the input and output of the program
 * As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan so that I can learn information about scanned/nearby AeroCubes
 * As an operator, given authentication, I want to use the web-app to access information and be able to modify settings/parameters so that I can have an interface to the AeroCube's scanning capabilities
