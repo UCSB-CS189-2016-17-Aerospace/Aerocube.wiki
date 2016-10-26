@@ -37,9 +37,13 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 [LucidChart Components Diagram](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
 ### Components ###
 **Image Processing** (ImP) - given image input, responsible for "scanning" the image and returning information about identified AeroCubes and their relative position and attitude
+
 **Controller** - instantiated whenever a scan occurs, and responsible for passing parameters to ImP as well as passing ImP's output back to whatever called it; additionally, also responsible for interacting with the database controller to persist the results
+
 **Database Controller** (DB Controller) - abstracts calls to the database for the controller
+
 **Server** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
+
 **Web App** - serves as a human-friendly, graphical interface to the scanning capabilities of the ImP; queries the database directly instead of going through the database controller
 ### User Interaction/Experience
 
