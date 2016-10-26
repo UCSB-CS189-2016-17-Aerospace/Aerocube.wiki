@@ -20,6 +20,10 @@ We plan to use a web application and flask server to simulate the picosatellites
 * Process video of AeroCubes in order to track their movement
 
 ### Background
+Satellites require maintenance for fueling, updates, and repairs. Astronauts undergo missions to service these satellites, via manual retrieval from a shuttle or they have attempted to use remote communicate from a shuttle. The former maintenance method is costly, limited to high-priority space objects in orbit, and they do not use autonomous algorithms for removing labor from the astronaut. Orbital communication from a shuttle to a satellite is often unreachable[2]. To address power consumption concerns and maintenance, a satellite must utilize optimal power consumption to compute quality-standard attitude measures. 
+
+Swarms of picosatellites are now being prototyped to address these maintenance problems[2]. Theory has proposed using swarms of picosatellites to track and tether space objects in a network[2]. Space tethering has created solutions for momentum exchange, formation flying, propulsion, creating electromagnetic and kinematic generators, studying orbitial plasma dynamics, and ‘tidal stabilization’ (i.e., gravity gradient stabilization)[4]. Space tethering research have hypothesized the potential creation for a class of ‘Space Elevators’ for moving orbital-objects across altitudes[4]. In 2007, a space tethering experiment, Multi-Application Surviable Tether (MAST), deployed a swarm of CubeSats (three geosynchronous CubeSats) in space to study tether survivability. Other notable both successful, active,  failures, or destroyed have included: ‘Vegan Flight Maid’ for communication research and GeneSat-1 for biological research and technology advances [3]. A CubeSat deployment(AAU CubeSat), most applicable for the purpose of creating an attitude control system with cameras, was launched by the Aalborg University in Demark on June 30, 2003 [1]. The mission was partially successful; Upon orbit, the CubeSats were unable to send and receive communication, and the battery had failed after a month. 
+
 Picosatellites have not used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space to address power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measures.
 
 Computer Vision algorithms and Machine Learning algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. However, a Computer Vision algorithm and Machine Learning algorithm applied to the specific purpose of estimating a picosatellite's attitude and identifying picosatellites in a cluster (at low power consumption), has not been performed. Provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms. like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as a NVIDIA Jetson TX1.
@@ -27,6 +31,19 @@ Computer Vision algorithms and Machine Learning algorithms have addressed the ge
 Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%). Computer Vision algorithms have the problem of disbursing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identify features that can predict images based off pixel densities in a matrix. Having a human construct object classification algorithms using pixel density features is not intuitive for unique objects.
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects at human performance levels (~5% error rate). Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
+
+```
+
+[1] Alminde, Lars, Morten Bisgaard, Dennis Vinther, Tor Viscor, and Kasper Ostergard. "Educational value and lessons learned from the aau-cubesat project." In _Recent Advances in Space Technologies, 2003. RAST'03. International Conference on. Proceedings of_, pp. 57-62. IEEE, 2003.
+
+[2] Jasiobedski, Piotr, Michael Greenspan, and Gerhard Roth. _Pose determination and tracking for autonomous satellite capture_. National Research Council of Canada, 2001.
+
+[3] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725 (accessed September 20, 2016).
+
+
+[4] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778 (accessed July 28, 2016).
+
+
 
 ### Assumptions
 * On-board camera will be able to take pictures at a 60 degree FOV
