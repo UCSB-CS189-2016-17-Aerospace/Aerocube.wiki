@@ -14,9 +14,10 @@ Fiducial Markers will be placed on each face of the CubeSats.  These Markers wil
 
 ### Technical Goals/Objectives ###
 #### Base Goal ####
-We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image processor (IMP).  The IMP will search of the chilitags in the image and calculate position and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
+We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image Processor (ImP).  The ImP will search of the chilitags in the image and calculate position and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
 #### Stretch Goals
-* Apply TensorFlow machine learning to IMP to improve results
+* Apply TensorFlow machine learning to ImP to improve results
+* Process video of AeroCubes in order to track their movement
 
 ### Background
 Picosatellites have not used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space to address power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measures.
@@ -32,10 +33,10 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 * Fiducial markers may only be up to 3 cm by 3 cm
 * Neighboring AeroCubes will be about 1 m away from camera
 
-## System Architecture Overview ##   
-### High-Level Diagram ###
+## System Architecture Overview
+### High-Level Diagram
 [LucidChart Components Diagram](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
-### Components ###
+### Components
 **Image Processing** (ImP) - given image input, responsible for "scanning" the image and returning information about identified AeroCubes and their relative position and attitude
 
 **Controller** - instantiated whenever a scan occurs, and responsible for passing parameters to ImP as well as passing ImP's output back to whatever called it; additionally, also responsible for interacting with the database controller to persist the results
