@@ -32,18 +32,17 @@ Before the presence of deep learning in Computer Vision, object identification a
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects at human performance levels (~5% error rate). Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
 
-```
+---
 
 [1] Alminde, Lars, Morten Bisgaard, Dennis Vinther, Tor Viscor, and Kasper Ostergard. "Educational value and lessons learned from the aau-cubesat project." In _Recent Advances in Space Technologies, 2003. RAST'03. International Conference on. Proceedings of_, pp. 57-62. IEEE, 2003.
 
 [2] Jasiobedski, Piotr, Michael Greenspan, and Gerhard Roth. _Pose determination and tracking for autonomous satellite capture_. National Research Council of Canada, 2001.
 
-[3] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725 (accessed September 20, 2016).
+[3] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725? (accessed September 20, 2016).
 
+[4] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778> (accessed July 28, 2016).
 
-[4] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778 (accessed July 28, 2016).
-
-
+---
 
 ### Assumptions
 * On-board camera will be able to take pictures at a 60 degree FOV
