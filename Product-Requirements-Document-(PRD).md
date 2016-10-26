@@ -1,4 +1,4 @@
-# Awesome Team Project Name Here – Product Requirements Document (PRD) #
+# Awesome Team Project Name Here – Product Requirements Document (PRD)
 **Team Name**: Your Fire Nation
 
 **Authors**: Alex Thielk, Andrew Tran, Angel Ortega, Eric Swenson, Gustavo Cornejo
@@ -6,12 +6,19 @@
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
 ***
 
-## Introduction ##
-### Problem Statement ###
+## Introduction
+### Problem Statement
 Picosatellites require the positional information and attitude of neighboring picosatellites to maintain their formation. Ideally, this information should be calculated on-board with low latency and resource consumption (namely power, which would be particularly limited on picosatellites). Therefore, the proposed solution is to use the AeroCube and its on-board camera to retrieve photos and process them to identify other AeroCubes. Other AeroCubes will be identifiable via fiducial markers that will have information on the AeroCube's identification as well as its relative position and attitude.
 
 Fiducial Markers will be placed on each face of the CubeSats.  These Markers will contain information about the face and ID of the CubeSat they are on.  Using that information coupled with the rotation skew and size of the marker we will calculate the quaternion for the CubeSat.  
 
+### Technical Goals/Objectives ###
+#### Base Goal ####
+We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image processor (IMP).  The IMP will search of the chilitags in the image and calculate position and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
+#### Stretch Goals
+* Apply TensorFlow machine learning to IMP to improve results
+
+### Background
 Picosatellites have not used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space to address power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measures.
 
 Computer Vision algorithms and Machine Learning algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. However, a Computer Vision algorithm and Machine Learning algorithm applied to the specific purpose of: estimating a picosatellites’ attitude and identifying picosatellites in a cluster (at low power consumption), has not been performed. Provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms. like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as a NVIDIA Jetson TX1. 
@@ -20,23 +27,18 @@ Before the presence of deep learning in Computer Vision, object identification a
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects at human performance levels (~5% error rate). Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
 
-### Technical Goals/Objectives ###
-#### Base Goal ####
-We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image processor (IMP).  The IMP will search of the chilitags in the image and calculate position and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
-#### Stretch Goals ####
-* Apply TensorFlow machine learning to IMP to improve results
+### Assumptions
+* On-board camera will be able to take pictures at a 60 degree FOV
+* Fiducial markers may only be up to 3 cm by 3 cm
+* Neighboring AeroCubes will be about 1 m away from camera
 
-### Assumptions ###
-   On-board camera will be able to take clear pictures.
-
-## System Architecture Overview ##
-   
+## System Architecture Overview ##   
 ### High-Level Diagram ###
 [LucidChart Components Diagram](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
 ### User Interaction/Experience ###
 
 ## Requirements (Functional & Non-Functional) ##
-* Given an Image it must scan for an AeroCube. If found calculate attitude and position.
+* Given an Image it must scan for an AeroCube. If found, calculate attitude and position.
 * It needs to be able to distinguish each AeroCube from the others in its formation.
 * Has a web-app interface to help with testing and monitoring.
 * It needs to be able to scan an image in under 4 seconds.
@@ -50,16 +52,17 @@ We plan to use a web application and flask server to simulate the picosatellites
 * As an operator, I want to send an image to the AeroCube via the web-app so that I can scan images
 * As an operator, I want to use the web-app to view the database and visualize statics through graphs and charts so that I can have a better understanding of the AeroCube scan results
     
-### Prototyping Code ###
-### Tests ###
-### Metrics ###
-Speed: pictures per second. <br />
-Attitude accuracy: degrees from actual axis. <br />
-search Accuracy: percent of correctly finding AeroCube in image. <br />
-## System Models: Contexts, Sequences, Behavioral/UML, State ##
+### Prototyping Code
+### Tests
+### Metrics
+* Speed: pictures per second
+* Attitude accuracy: degrees from actual axis
+* Search Accuracy: percent of correctly finding AeroCube in image
 
-## Appendices ##
-### Technologies Employed ###
+## System Models: Contexts, Sequences, Behavioral/UML, State
+
+## Appendices
+### Technologies Employed
 * Firebase
 * Flask server
 * Chilitags
