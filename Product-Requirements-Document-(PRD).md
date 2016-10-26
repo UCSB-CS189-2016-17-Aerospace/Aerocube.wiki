@@ -119,3 +119,14 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 * GPU Computation
    * [NVIDIA CUDA](http://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
    * [PyCUDA](https://developer.nvidia.com/pycuda) - Python wrapper for CUDA functions with [minimal overhead](https://pypi.python.org/pypi/pycuda)
+
+### Glossary / Style Guide
+Glossary of brief descriptions for important terms used in this project that also doubles as a style guide. Further documentation (both in code comments, other wiki pages, or elsewhere) should try to adhere to any style precedents set in this section.
+* **AeroCube** - shorthand for the Aerospace Picosatellite; to be used in favor of PicoSat (generic term for small satellites weighing 0.1 to 1 kg), CubeSat (standard form-factor picosatellite)
+* **Fiducial Marker** - object/marker in image used as a point of reference or a measure
+* **[JetPack L4T](https://developer.nvidia.com/embedded/jetpack)** - (a.k.a. Jetson Development Pack for Linux for Tegra) bundle installer for software tools required for Jetson
+* **[Jetson TX1](http://elinux.org/Jetson_TX1)** - embedded system-on-module (SoM) useful for computer vision, deep learning (deployable on AeroCubes)
+* **Pose Estimation** - (i.e., attitude) the measure of a combination of position and orientation; not to be confused with position estimation
+* **Position Estimation** - not to be confused with pose estimation (see above)
+* **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
+* **[Tegra](http://www.nvidia.com/object/tegra.html)** - mobile NVIDIA GPU
