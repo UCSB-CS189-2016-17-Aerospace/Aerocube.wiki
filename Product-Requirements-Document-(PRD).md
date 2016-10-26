@@ -78,6 +78,9 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 
 ## Appendices
 ### Technologies Employed
-* Firebase
-* Flask server
-* Chilitags
+* [Firebase](https://firebase.google.com/docs/database/) - NoSQL database using JSON to persist data
+* [Flask Server](http://flask.pocoo.org/) - lightweight Python server
+* Image Processing
+   * [Chilitags](https://github.com/chili-epfl/chilitags) - robust fiducial marker library in C++ with pose estimation
+   * [ArUco](http://www.uco.es/investiga/grupos/ava/node/26) - fiducial marker library in C++ with [pose estimation](http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
+   * [Python ArUco](https://github.com/fehlfarbe/python-aruco) - Python wrappers for ArUco library
