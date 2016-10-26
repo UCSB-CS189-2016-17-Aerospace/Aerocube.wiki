@@ -84,7 +84,7 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 * Image processing should be able to run under a defined threshold of power consumption
 
 ### User Stories / Use Cases ###
-* As an operator, I want to see what the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
+* As an operator, I want to see what items the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
    * Acceptance case: ImP should be able to accept image input and return information about identified AeroCubes and their relative position and attitude
 * As an operator, I want to view the results of a scan as well as the image input to the scan so that I can visually compare the input and output of the program
    * Acceptance case: interface on web app should include option to view original image and ImP output simultaneously (e.g., either on adjacent displays, or with information overlaid on image)
