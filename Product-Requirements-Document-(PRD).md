@@ -32,6 +32,8 @@ Before the presence of deep learning in Computer Vision, object identification a
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects and perform classification tasks at human performance levels (~5% error rate) [2][4][5]. Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
 
+TODO: https://ssco.gsfc.nasa.gov/rrm_llr-vt.html, http://www.nasa.gov/mission_pages/station/research/experiments/778.html, http://defense-update.com/newscast/0407/news/160407_pico.htm
+
 ---
 
 [1] Alminde, Lars, Morten Bisgaard, Dennis Vinther, Tor Viscor, and Kasper Ostergard. "Educational value and lessons learned from the aau-cubesat project." In _Recent Advances in Space Technologies, 2003. RAST'03. International Conference on. Proceedings of_, pp. 57-62. IEEE, 2003.
