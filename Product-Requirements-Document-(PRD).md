@@ -6,9 +6,18 @@
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
 
 ### Table of Contents
-[Introduction](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#introduction)
-[Problem Statement](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#problem-statement)
-[Technical Goals/Objectives](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#technical-goalsobjectives)
+1. [Introduction](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#introduction)
+   * [Problem Statement](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#problem-statement)
+   * [Technical Goals/Objectives](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#technical-goalsobjectives)
+      * [Base Goal](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#base-goal)
+      * [Stretch Goals](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#stretch-goals)
+   * [Assumptions](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#assumptions)
+   * [Background](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#background)
+2. [System Architecture Overview](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#system-architecture-overview)
+   * [High-Level Diagram](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#high-level-diagram)
+   * [Components](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#components)
+   * [User Interaction/Experience](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#user-interactionexperience)
+
 ***
 
 ## Introduction
@@ -23,6 +32,11 @@ We plan to use a web application and flask server to simulate the picosatellites
 #### Stretch Goals
 * Apply TensorFlow machine learning to ImP to improve results
 * Process video of AeroCubes in order to track their movement
+
+### Assumptions
+* On-board camera will be able to take pictures at a 60 degree FOV
+* Fiducial markers may only be up to 3 cm by 3 cm
+* Neighboring AeroCubes will be about 1 m away from camera
 
 ### Background
 Satellites require maintenance for fueling, updates, and repairs. Astronauts undergo missions to service these satellites, via manual retrieval from a shuttle or they have attempted to use remote communicate from a shuttle. The former maintenance method is costly, limited to high-priority space objects in orbit, and they do not use autonomous algorithms for removing labor from the astronaut. Orbital communication from a shuttle to a satellite is often unreachable[6]. To address power consumption concerns and maintenance, a satellite must utilize optimal power consumption to compute quality-standard attitude measures. 
@@ -57,13 +71,6 @@ TODO: https://ssco.gsfc.nasa.gov/rrm_llr-vt.html, http://www.nasa.gov/mission_pa
 [7] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725? (accessed September 20, 2016).
 
 [8] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778> (accessed July 28, 2016).
-
----
-
-### Assumptions
-* On-board camera will be able to take pictures at a 60 degree FOV
-* Fiducial markers may only be up to 3 cm by 3 cm
-* Neighboring AeroCubes will be about 1 m away from camera
 
 ## System Architecture Overview
 ### High-Level Diagram
