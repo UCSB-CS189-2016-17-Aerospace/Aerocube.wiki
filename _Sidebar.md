@@ -1,1 +1,0 @@
-[Introduction](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#introduction)
