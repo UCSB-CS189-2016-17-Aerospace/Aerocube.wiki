@@ -4,6 +4,11 @@
 **Authors**: Alex Thielk, Andrew Tran, Angel Ortega, Eric Swenson, Gustavo Cornejo
 
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
+
+### Table of Contents
+[Introduction](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#introduction)
+[Problem Statement](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#problem-statement)
+[Technical Goals/Objectives](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#technical-goalsobjectives)
 ***
 
 ## Introduction
