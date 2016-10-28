@@ -103,7 +103,9 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 **Server** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
 
 **Web App** - serves as a human-friendly, graphical interface to the scanning capabilities of the ImP; queries the database directly instead of going through the database controller
+
 ### User Interaction/Experience
+Human user interaction will occur through the web application, providing parameters or image(s) for the ImP to run with as well as configuration containing a target for persistent storage to store resulting information with. 
 
 ## Requirements (Functional & Non-Functional)
 ### Functional
