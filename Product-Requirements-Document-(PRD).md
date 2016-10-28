@@ -6,7 +6,7 @@
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
 
 ### Table of Contents
-1. [Introduction](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#introduction)
+1. [Introduction](#introduction)
    * [Problem Statement](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#problem-statement)
    * [Technical Goals/Objectives](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#technical-goalsobjectives)
       * [Base Goal](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#base-goal)
