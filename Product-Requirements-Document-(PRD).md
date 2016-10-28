@@ -16,7 +16,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 2. [System Architecture Overview](#system-architecture-overview)
    * [High-Level Diagram](#high-level-diagram)
    * [Components](#components)
-   * [User Interaction/Experience](user-interactionexperience)
+   * [User Interaction/Experience](#user-interactionexperience)
 3. [Requirements(Functional & Non-Functional)](#requirements-functional--non-functional)
    * [Functional](#functional)
    * [Non-Functional](#non-functional)
