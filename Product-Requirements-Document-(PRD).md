@@ -3,6 +3,8 @@
 
 **Authors**: Alex Thielk, Andrew Tran, Angel Ortega, Eric Swenson, Gustavo Cornejo
 
+**Meeting Minutes**: [Google Drive Folder](https://drive.google.com/open?id=0B4dNgWz2VUWwVWdmSmtaRmZiMHc)
+
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
 
 ### Table of Contents
