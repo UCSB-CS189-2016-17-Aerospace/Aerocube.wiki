@@ -25,6 +25,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
    * [Metrics](#metrics)
 4. [System Models: Contexts, Sequences, Behavioral/UML, State](#system-models-contexts-sequences-behavioraluml-state)
 5. [Appendices](#appendices)
+   * [Disambiguation](#disambiguation)
    * [Technologies Employed](#technologies-employed)
    * [Glossary / Style Guide](#glossary--style-guide)
    * [Meeting Documents](#meeting-documents)
