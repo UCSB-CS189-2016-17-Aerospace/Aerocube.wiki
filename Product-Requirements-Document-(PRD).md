@@ -138,6 +138,7 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 * [Web App](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/tree/a6905d92cdc4dc5f81fa67c2d4db768944f92111)
 * [Image Processing](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/tree/0c29eb53614a8bf0e2ff74139958db9c028bb7a3)
 * [Flask Server](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/af5ad1084d18dcbdb671830400e48a51c10d67cf)
+* [IPC Prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/ipcProto)
 
 ### Tests
 ### Metrics
