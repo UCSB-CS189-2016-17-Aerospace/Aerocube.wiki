@@ -37,6 +37,8 @@ Picosatellites require the positional information and attitude of neighboring pi
 
 Fiducial Markers will be placed on each face of the AeroCubes.  These markers will contain information about the face and ID of the AeroCube they are on.  Using that information coupled with the rotation, skew, and size of the marker will allow the calculation of the quaternion of the AeroCube (or more generally, the relative position and attitude of the AeroCube).
 
+In addition, it is also necessary to approach the problem with a highly modular design patterns; we do not have much of any information as to the potential ways that our deliverables would be incorporated into the actual processes running on an AeroCube, nor how those processes might be implemented. As a result, we need to provide effective interfaces for the use of the applications we write. 
+
 ### Technical Goals/Objectives ###
 #### Base Goal ####
 * Use a web application and Flask server to simulate the AeroCube's other systems, namely the output of the camera module
@@ -61,9 +63,9 @@ Swarms of picosatellites are now being prototyped to address these maintenance p
 
 One approach in improving spacecraft autonomy lies in Computer Vision and Machine Learning algorithms. These algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. Computer Vision has already been utilized as a technique in various aerospace missions, including allowing a robotic servicer spacecraft to identify a satellite's features in a gamut of lighting conditions in the Robotic Refueling Mission (RRM) Vision Task [7].
 
-Picosatellites have not traditionally used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space due to power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measurements. However, provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms, like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as the NVIDIA Jetson TX1.
+Picosatellites have not traditionally used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space due to power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measurements. However, provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms, like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as the NVIDIA Jetson TX1. The architecture advances in high performance CUDA computing of merely the last three or four years have simultaneously allowed for significant efficiency gains as well as smaller performance gains. 
 
-Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%)[5]. Computer Vision algorithms have the problem of disbursing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects [1][3]. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identify features that can predict images based off pixel densities in a matrix [3]. Having a human construct object classification algorithms using pixel density features is not intuitive for unique objects.
+Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%)[5]. Computer Vision algorithms have the problem of dispersing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects [1][3]. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identifying features that can predict images based off pixel densities in a matrix [3]. Human-developed object classification algorithms using pixel density features are not intuitive for uniquely shaped or structured objects.
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects and perform classification tasks at human performance levels (~5% error rate) [2][4][5]. Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
 
@@ -105,8 +107,8 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 ## Requirements (Functional & Non-Functional)
 ### Functional
 * Given an image, the program should be able to identify fiducial markers (placed on AeroCubes)
-* Having identified a fiducial marker, the program should be able to read the ID of the AeroCube encoded onto the marker
-* Having identified a fiducial marker, the program should be able to calculate attitude and position
+* Having identified a fiducial marker, the program should be able to read the ID of the AeroCube encoded by the marker
+* Having identified a fiducial marker, the program should be able to calculate relative attitude and position
 * Web app interface will allow for access to the image scanner, especially for testing and monitoring
 
 ### Non-Functional
@@ -120,7 +122,9 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
    * Acceptance case: interface on web app should include option to view original image and ImP output simultaneously (e.g., either on adjacent displays, or with information overlaid on image)
 * **User Story**: As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan so that I can learn information about scanned/nearby AeroCubes
    * Acceptance case: controller API should allow for other programs to call it with parameters
-* **User Story**: As an operator, given authentication, I want to use the web-app to access information and be able to modify settings/parameters so that I can have an interface to the AeroCube's scanning capabilities
+* **User Story**: As an operator, I want to be able to log-in to the webapp to access its control and information displaying UX
+   * Acceptance case: the web app should not offer any UI/UX relating to the cube-sat information or controls unless a user is authenticated. 
+* **User Story**: As an operator, I want to use the web-app to access information and be able to modify settings/parameters so that I can have an interface to the AeroCube's scanning capabilities
    * Acceptance case: web app should allow an operator to modify controller settings/parameters
 * **User Story**: As an operator, I want to use the web-app to access a backlog so that I can view more verbose, detailed output of the AeroCube's activity
    * Acceptance case: web app should contain way to view any logs generated by the programs on the AeroCube
@@ -133,7 +137,8 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 ### Tests
 ### Metrics
 * Speed: pictures per second
-* Attitude accuracy: degrees from actual axis
+* Processing Time: time required to complete processing a single image as well as storing and returning results
+* Attitude Accuracy: degrees from actual relative axis
 * Search Accuracy: percent of correctly finding AeroCube in image
 
 ## System Models: Contexts, Sequences, Behavioral/UML, State
