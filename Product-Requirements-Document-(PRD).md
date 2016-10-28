@@ -119,6 +119,13 @@ Human user interaction will occur through the web application, providing paramet
 * Program needs to be able to scan an image and compute information about identified fiducial markers in under 4 seconds
 * Image processing should be able to run under a defined threshold of power consumption
 
+
+## User Types:
+  * *Operator*: A person who is engaging with the Aerocube Web App
+      * *Stationed Operator*: A person engaging with the Aerocube Web App from a far distance 
+      * *Space Shuttle Operator*: A person engaging with the Aerocube Web App from a close distance
+  * *External Programmer*: A person with administrative access to the Aerocube device
+
 ### User Stories / Use Cases ###
 * **User Story**: As an operator, I want to see what items the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
    * Acceptance case: ImP should be able to accept image input and return information about identified AeroCubes and their relative position and attitude
