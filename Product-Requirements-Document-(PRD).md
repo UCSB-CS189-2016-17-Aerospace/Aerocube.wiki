@@ -165,6 +165,7 @@ Human user interaction will occur through the web application, providing paramet
 ## Appendices
 ### Disambiguation
 * None of the components built for this product should directly control the attitude or positioning of either the acting AeroCube or any identified AeroCubes
+* None of the components built for this product should communicate with AeroCubes outside of the acting AeroCube
 
 ### Technologies Employed
 * [Firebase](https://firebase.google.com/docs/database/) - NoSQL database using JSON to persist data
