@@ -3,8 +3,6 @@
 
 **Authors**: Alex Thielk, Andrew Tran, Angel Ortega, Eric Swenson, Gustavo Cornejo
 
-**Meeting Minutes**: [Google Drive Folder](https://drive.google.com/open?id=0B4dNgWz2VUWwVWdmSmtaRmZiMHc)
-
 As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lectures/requirements.pdf).
 
 ### Table of Contents
@@ -29,6 +27,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 5. [Appendices](#appendices)
    * [Technologies Employed](#technologies-employed)
    * [Glossary / Style Guide](#glossary--style-guide)
+   * [Meeting Documents](#meeting-documents)
 
 ***
 
@@ -172,3 +171,6 @@ Glossary of brief descriptions for important terms used in this project that als
 * **Position Estimation** - not to be confused with pose estimation (see "attitude" or "pose estimation")
 * **Scan** - to process an image in order to obtain useful information from it, namely the presence of other AeroCubes and their pose, attitude
 * **[Tegra](http://www.nvidia.com/object/tegra.html)** - mobile NVIDIA GPU
+
+### Meeting Documents
+* [Google Drive Folder](https://drive.google.com/open?id=0B4dNgWz2VUWwVWdmSmtaRmZiMHc)
