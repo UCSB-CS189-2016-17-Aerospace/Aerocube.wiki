@@ -121,7 +121,7 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
    * Acceptance case: ImP should be able to accept image input and return information about identified AeroCubes and their relative position and attitude
 * **User Story**: As an operator, I want to view the results of a scan as well as the image input to the scan so that I can visually compare the input and output of the program
    * Acceptance case: interface on web app should include option to view original image and ImP output simultaneously (e.g., either on adjacent displays, or with information overlaid on image)
-* **User Story**: As an external program, be able to authenticate and gain permissions with AeroCube
+* **User Story**: As an external program, be able to authenticate and gain permissions from AeroCube
    * Acceptance case: External Program can communicate with the AeroCube
 * **User Story**: As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan so that I can learn information about scanned/nearby AeroCubes
    * Acceptance case: controller API should allow for other programs to call it with parameters
