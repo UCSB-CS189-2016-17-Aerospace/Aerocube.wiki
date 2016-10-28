@@ -133,6 +133,8 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
    * Acceptance case: web app should allow an operator to upload an image for ImP scanning
 * **User Story**: As an operator, I want to use the web-app to view the database and visualize statics through graphs and charts so that I can have a better understanding of the AeroCube scan results
    * Acceptance case: web app should have interface for operator to view database information in visually appealing way
+* **User Story**: As an operator, I want to store the results of a scan off the AeroCube so I can access the data even when AeroCube is hibernating  
+   * Acceptance case: after a scan the results should be saved to a database off of the AeroCube
     
 ### Prototyping Code/Tests
 * [Web App](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/tree/a6905d92cdc4dc5f81fa67c2d4db768944f92111)
