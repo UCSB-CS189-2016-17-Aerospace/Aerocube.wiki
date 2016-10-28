@@ -44,6 +44,7 @@ Fiducial Markers will be placed on each face of the AeroCubes.  These markers wi
 * Scan images using the Image Processing component to identify fiducial markers (and consequently, other AeroCubes), and return information on their IDs, position, and attitude
 * Persist information from the Image Processing process by having the controller call the database controller, which will make calls to the database
 * Use the web application to access the database in order to query for and visualize information
+
 #### Stretch Goals
 * Apply TensorFlow machine learning to ImP to improve results
 * Process video of AeroCubes in order to track their movement
