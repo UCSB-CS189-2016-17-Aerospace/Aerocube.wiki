@@ -19,6 +19,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
    * [User Interaction/Experience](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#user-interactionexperience)
 3. [Requirements(Functional & Non-Functional)](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#requirements-functional--non-functional)
    * [Functional](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#functional)
+   * [Non-Functional](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-%28PRD%29/_edit#non-functional)
    * [User Stories / Use Cases](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#user-stories--use-cases)
    * [Prototyping Code](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#prototyping-code)
    * [Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/wiki/Product-Requirements-Document-(PRD)#tests)
@@ -34,11 +35,15 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 ### Problem Statement
 Picosatellites require the positional information and attitude of neighboring picosatellites to maintain their formation. Ideally, this information should be calculated on-board with low latency and resource consumption (namely power, which would be particularly limited on picosatellites). Therefore, the proposed solution is to use the AeroCube and its on-board camera to retrieve photos and process them to identify other AeroCubes. Other AeroCubes will be identifiable via fiducial markers that will have information on the AeroCube's identification as well as its relative position and attitude.
 
-Fiducial Markers will be placed on each face of the CubeSats.  These Markers will contain information about the face and ID of the CubeSat they are on.  Using that information coupled with the rotation skew and size of the marker we will calculate the quaternion for the CubeSat.  
+Fiducial Markers will be placed on each face of the AeroCubes.  These markers will contain information about the face and ID of the AeroCube they are on.  Using that information coupled with the rotation, skew, and size of the marker will allow the calculation of the quaternion of the AeroCube (or more generally, the relative position and attitude of the AeroCube).
 
 ### Technical Goals/Objectives ###
 #### Base Goal ####
-We plan to use a web application and flask server to simulate the picosatellites other systems.  Using these we will pass in pictures to the controller, which would then in turn pass it to the Image Processor (ImP).  The ImP will search of the chilitags in the image and calculate position and attitude from the image.  These results will be sent back to the controller.  The controller will then send that data to our Data Base where it is accessible by the web app.  
+* Use a web application and Flask server to simulate the AeroCube's other systems, namely the output of the camera module
+* Pass in images to the controller, which then passes on those pictures and any additional parameters to the Image Processing (ImP) component
+* Scan images using the Image Processing component to identify fiducial markers (and consequently, other AeroCubes), and return information on their IDs, position, and attitude
+* Persist information from the Image Processing process by having the controller call the database controller, which will make calls to the database
+* Use the web application to access the database in order to query for and visualize information
 #### Stretch Goals
 * Apply TensorFlow machine learning to ImP to improve results
 * Process video of AeroCubes in order to track their movement
@@ -49,19 +54,17 @@ We plan to use a web application and flask server to simulate the picosatellites
 * Neighboring AeroCubes will be about 1 m away from camera
 
 ### Background
-Satellites require maintenance for fueling, updates, and repairs. Astronauts undergo missions to service these satellites, via manual retrieval from a shuttle or they have attempted to use remote communicate from a shuttle. The former maintenance method is costly, limited to high-priority space objects in orbit, and they do not use autonomous algorithms for removing labor from the astronaut. Orbital communication from a shuttle to a satellite is often unreachable[6]. To address power consumption concerns and maintenance, a satellite must utilize optimal power consumption to compute quality-standard attitude measures. 
+Satellites require maintenance for fueling, updates, and repairs. Astronauts undergo missions to service these satellites, via manual retrieval from a shuttle or remote communication from a shuttle. The former maintenance method is costly, limited to high-priority space objects in orbit, and do not use autonomous algorithms for removing labor from the astronaut. Orbital communication from a shuttle to a satellite is often unreachable[6]. To address power consumption concerns and maintenance, a satellite must utilize optimal power consumption to compute quality-standard attitude measures. 
 
-Swarms of picosatellites are now being prototyped to address these maintenance problems[6]. Theory has proposed using swarms of picosatellites to track and tether space objects in a network[6]. Space tethering has created solutions for momentum exchange, formation flying, propulsion, creating electromagnetic and kinematic generators, studying orbitial plasma dynamics, and ‘tidal stabilization’ (i.e., gravity gradient stabilization)[8]. Space tethering research have hypothesized the potential creation for a class of ‘Space Elevators’ for moving orbital-objects across altitudes[8]. In 2007, a space tethering experiment, Multi-Application Surviable Tether (MAST), deployed a swarm of CubeSats (three geosynchronous CubeSats) in space to study tether survivability. Other notable both successful, active,  failures, or destroyed have included: ‘Vegan Flight Maid’ for communication research and GeneSat-1 for biological research and technology advances [7]. A CubeSat deployment(AAU CubeSat), most applicable for the purpose of creating an attitude control system with cameras, was launched by the Aalborg University in Demark on June 30, 2003 [1]. The mission was partially successful; Upon orbit, the CubeSats were unable to send and receive communication, and the battery had failed after a month. 
+Swarms of picosatellites are now being prototyped to address these maintenance problems [6]. Theory has proposed using swarms of picosatellites to track and tether space objects in a network [6]. Space tethering has created solutions for momentum exchange, formation flying, propulsion, creating electromagnetic and kinematic generators, studying orbital plasma dynamics, and ‘tidal stabilization’ (i.e., gravity gradient stabilization) [9]. Space tethering researchers have hypothesized the potential creation for a class of ‘Space Elevators’ for moving orbital-objects across altitudes[9]. In 2007, a space tethering experiment, Multi-Application Survivable Tether (MAST), deployed a swarm of CubeSats (three geosynchronous CubeSats) in space to study tether survivability. Other notable attempts (successful, active, failed, or destroyed) include: ‘Vegan Flight Maid’ for communication research, and GeneSat-1 for biological research and technology advances [8]. A CubeSat deployment (AAU CubeSat), most applicable for the purpose of creating an attitude control system with cameras, was launched by the Aalborg University in Denmark on June 30, 2003 [1]. The mission was only partially successful; upon orbit, the CubeSats were unable to send and receive communication, and the battery had failed after a month.
 
-Picosatellites have not used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space to address power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measures.
+One approach in improving spacecraft autonomy lies in Computer Vision and Machine Learning algorithms. These algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. Computer Vision has already been utilized as a technique in various aerospace missions, including allowing a robotic servicer spacecraft to identify a satellite's features in a gamut of lighting conditions in the Robotic Refueling Mission (RRM) Vision Task [7].
 
-Computer Vision algorithms and Machine Learning algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. However, a Computer Vision algorithm and Machine Learning algorithm applied to the specific purpose of estimating a picosatellite's attitude and identifying picosatellites in a cluster (at low power consumption), has not been performed. Provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms. like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as a NVIDIA Jetson TX1.
+Picosatellites have not traditionally used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space due to power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measurements. However, provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms, like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as the NVIDIA Jetson TX1.
 
 Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%)[5]. Computer Vision algorithms have the problem of disbursing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects [1][3]. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identify features that can predict images based off pixel densities in a matrix [3]. Having a human construct object classification algorithms using pixel density features is not intuitive for unique objects.
 
 Now, alternative approaches to predict behavior from pixel densities exist. A subsidiary of Machine Learning, Deep Learning allows for a computer to learn to construct computer vision features for classifying an object. With iterations in Deep Learning, Deep Learning algorithms can correctly identify objects and perform classification tasks at human performance levels (~5% error rate) [2][4][5]. Adapting this Deep Neural Network model to picosatellites for the purpose of optimal pose estimation and picosatellite identification has not been performed. This multivariate objective of measuring attitude and identifying picosatellites at low power consumption with deep learning and computer vision algorithms on a small embedded computing device provides a large step in learning to solve complex problems on increasingly small and powerful devices.
-
-TODO: https://ssco.gsfc.nasa.gov/rrm_llr-vt.html, http://www.nasa.gov/mission_pages/station/research/experiments/778.html, http://defense-update.com/newscast/0407/news/160407_pico.htm
 
 ---
 
@@ -71,16 +74,17 @@ TODO: https://ssco.gsfc.nasa.gov/rrm_llr-vt.html, http://www.nasa.gov/mission_pa
 
 [3] Graduate Summer School: Deep Learning, Feature Learning "Deep Learning, Self-Taught Learning and Unsupervised Feature Learning (Part 1 Slides1-68; Part 2 Slides 69-109)" <http://helper.ipam.ucla.edu/publications/gss2012/gss2012_10595.pdf>
 
-
 [4] Han, Tony. "Around the World in 60 Days: Getting Deep Speech to Work in Mandarin." Around the World in 60 Days: Getting Deep Speech to Work in Mandarin. Baidu Inc, Feb. 2016. Web. 26 Oct. 2016. <http://svail.github.io/mandarin/>.
 
 [5] Huang, Jen-Hsun, and Andrew Ng. "GTC China: AI, Deep Learning with Jen-Hsun Huang & Baidu's Andrew Ng." YouTube. NVIDIA, 21 Sept. 2016. Web. 26 Oct. 2016. <http://www.youtube.com/watch?v=FPM3nmlaN00>.
 
 [6] Jasiobedski, Piotr, Michael Greenspan, and Gerhard Roth. _Pose determination and tracking for autonomous satellite capture_. National Research Council of Canada, 2001.
 
-[7] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725? (accessed September 20, 2016).
+[7] "RRM Task : Launch Lock Removal and Vision." NASA. NASA, n.d. Web. 28 Oct. 2016.
 
-[8] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778> (accessed July 28, 2016).
+[8] Wikipedia contributors, "List of CubeSats," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=List_of_CubeSats&oldid=740262725? (accessed September 20, 2016).
+
+[9] Wikipedia contributors, "Space tether," _Wikipedia, The Free Encyclopedia_, <https://en.wikipedia.org/w/index.php?title=Space_tether&oldid=731884778> (accessed July 28, 2016).
 
 ## System Architecture Overview
 ### High-Level Diagram
@@ -103,6 +107,7 @@ TODO: https://ssco.gsfc.nasa.gov/rrm_llr-vt.html, http://www.nasa.gov/mission_pa
 * Having identified a fiducial marker, the program should be able to read the ID of the AeroCube encoded onto the marker
 * Having identified a fiducial marker, the program should be able to calculate attitude and position
 * Web app interface will allow for access to the image scanner, especially for testing and monitoring
+
 ### Non-Functional
 * Program needs to be able to scan an image and compute information about identified fiducial markers in under 4 seconds
 * Image processing should be able to run under a defined threshold of power consumption
