@@ -155,6 +155,9 @@ Human user interaction will occur through the web application, providing paramet
 ## System Models: Contexts, Sequences, Behavioral/UML, State
 
 ## Appendices
+### Disambiguation
+
+
 ### Technologies Employed
 * [Firebase](https://firebase.google.com/docs/database/) - NoSQL database using JSON to persist data
 * [Flask Server](http://flask.pocoo.org/) - lightweight Python server
