@@ -87,6 +87,7 @@ Glossary of brief descriptions for important terms used in this project that als
       * Each module separated into opencv_test_\<MODULE_NAME\> and opencv_perf_\<MODULE_NAME\>
    * http://stackoverflow.com/questions/1283147/is-it-possibile-to-use-tdd-with-image-processing-algorithms
 * C++ Testing Framework
+   * [GoogleTest Primer](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md)
    * [Valgrind](http://valgrind.org/) - an instrumentation framework used to find memory leaks
 * C++ Templating Libraries
     * Eigen - a C++ templating library for Linear Algebra, matrices, vectors, geometric transformations and other operations
