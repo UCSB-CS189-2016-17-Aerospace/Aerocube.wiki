@@ -16,6 +16,10 @@ Glossary of brief descriptions for important terms used in this project that als
    * List of parameters and descriptions
    * Return value and description
 
+## References
+* [Python Name Mangling](http://stackoverflow.com/questions/7456807/python-name-mangling)
+* [Python Usage of Single or Double Underscores](http://softwareengineering.stackexchange.com/questions/229804/usage-of-while-declaring-any-variables-or-class-member-in-python)
+
 # _Reference Material_
 
 ## Aerospace Picosatellite (a.k.a. Aerocube, CubeSat)
