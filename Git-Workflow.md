@@ -10,7 +10,7 @@ _Version 0.1_
    * bugfix
    * chore
 
-## Creating a a pull request
+## Creating a pull request
 1. Switch to the develop branch
 1. Make sure develop is up to date (pull)
 1. Merge develop into your working branch
