@@ -166,6 +166,13 @@ Human user interaction will occur through the web application, providing paramet
 ### Event Response
 ### System State
 ### Classes/Objects
+* **AeroCube Marker** - a fiducial marker placed on the side of an AeroCube to allow for AeroCube identification and pose estimation
+* **AeroCube Event** - a message regarding a request, response, or state that can be passed between different functional components to initiate data flow
+   * Different derived classes signify what kind of event is being handled (e.g., an Image Event versus a Response Event)
+   * Every event has a payload (which may or may not be empty) which carries additional information about the event (e.g., information about the image to be processed for an Image Event)
+   * Each event will be handled by an event handler
+* **AeroCube** - object containing information about an AeroCube, its pose, ID, etc.
+   * Has many AeroCube Markers
 
 ## Appendices
 ### Disambiguation
