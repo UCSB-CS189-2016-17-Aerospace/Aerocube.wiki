@@ -93,7 +93,7 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 ## System Architecture Overview
 ### High-Level Diagram
 [LucidChart Components Diagram Link](https://www.lucidchart.com/documents/view/b7732e94-bd1a-4f40-aeee-ecda0076bbef)
-![LucidChart Diagram](https://photos.smugmug.com/Other/Watermarks/n-bXV6c/i-T4fVvzj/0/X3/i-T4fVvzj-X3.jpg)
+![LucidChart Diagram](https://photos.smugmug.com/Other/Unsorted/i-r2h7dk7/0/O/PRDv2HLD.png)
 ### Components
 **Image Processing** (ImP) - given image input, responsible for "scanning" the image and returning information about identified AeroCubes and their relative position and attitude
 
