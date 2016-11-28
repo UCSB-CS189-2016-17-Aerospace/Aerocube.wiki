@@ -23,7 +23,11 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
    * [User Stories / Use Cases](#user-stories--use-cases)
    * [Prototyping Code/Tests](#prototyping-codetests)
    * [Metrics](#metrics)
-4. [System Models: Contexts, Sequences, Behavioral/UML, State](#system-models-contexts-sequences-behavioraluml-state)
+4. [System Models](#system-models)
+   * [UML Diagram](#uml-diagram)
+   * [Use Cases and Operators](#use-cases-and-operators)
+   * [Primary Flow System Sequence Diagram](#system-sequence-diagram)
+   * [System State](#system-state)
 5. [Appendices](#appendices)
    * [Disambiguation](#disambiguation)
    * [Technologies Employed](#technologies-employed)
@@ -45,17 +49,19 @@ In addition, it is also necessary to approach the problem with a highly modular 
 * Use a web application and Flask server to simulate the AeroCube's other systems, namely the output of the camera module
 * Pass in images to the controller, which then passes on those pictures and any additional parameters to the Image Processing (ImP) component
 * Scan images using the Image Processing component to identify fiducial markers (and consequently, other AeroCubes), and return information on their IDs, position, and attitude
-* Persist information from the Image Processing process by having the controller call the database controller, which will make calls to the database
-* Use the web application to access the database in order to query for and visualize information
+* Persist information from the Image Processing process by having the controller pass an event to the Internal Storage component.
+* Send information to outside sources by having the controller pass an event to the External Communication module
 
 #### Stretch Goals
 * Apply TensorFlow machine learning to ImP to improve results
 * Process video of AeroCubes in order to track their movement
+* Use the web application to access the database in order to query for and visualize information
+* Handle alternate flows that result from degraded or impaired image quality
 
 ### Assumptions
-* On-board camera will be able to take pictures at a 60 degree FOV
+* Images will be taken with a 60 degree FOV
 * Fiducial markers may only be up to 3 cm by 3 cm
-* Neighboring AeroCubes will be about 1 m away from camera
+* Neighboring AeroCubes will be approximately 1m away from camera
 
 ### Background
 Satellites require maintenance for fueling, updates, and repairs. Astronauts undergo missions to service these satellites, via manual retrieval from a shuttle or remote communication from a shuttle. The former maintenance method is costly, limited to high-priority space objects in orbit, and do not use autonomous algorithms for removing labor from the astronaut. Orbital communication from a shuttle to a satellite is often unreachable[6]. To address power consumption concerns and maintenance, a satellite must utilize optimal power consumption to compute quality-standard attitude measures. 
@@ -64,7 +70,7 @@ Swarms of picosatellites are now being prototyped to address these maintenance p
 
 One approach in improving spacecraft autonomy lies in Computer Vision and Machine Learning algorithms. These algorithms have addressed the generic problem of object recognition, classification, localization, and 3D motion-tracking. Computer Vision has already been utilized as a technique in various aerospace missions, including allowing a robotic servicer spacecraft to identify a satellite's features in a gamut of lighting conditions in the Robotic Refueling Mission (RRM) Vision Task [7].
 
-Picosatellites have not traditionally used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space due to power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measurements. However, provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms, like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as the NVIDIA Jetson TX1. The architecture advances in high performance CUDA computing of merely the last three or four years have simultaneously allowed for significant efficiency gains as well as smaller performance gains. 
+Picosatellites have not traditionally used computer vision algorithms for (a) identifying neighboring picosatellites and (b) estimating attitude and position of neighboring satellites. Because picosatellites are not retrieved from space due to power consumption concerns and maintenance, a picosatellite must utilize optimal power consumption to compute quality-standard attitude measurements. However, provided with high computing power, past algorithms can now be performed at efficient speeds. Machine Learning algorithms, like Deep Neural Networks (DNNs), are now capable of processing on embedded computing devices such as the NVIDIA Jetson TX1 running a 256 CUDA core Maxwell GPU. The architecture advances in high performance CUDA computing of merely the last three or four years have simultaneously allowed for significant efficiency gains as well as smaller performance gains. 
 
 Before the presence of deep learning in Computer Vision, object identification algorithms had high error rates (~20-30%)[5]. Computer Vision algorithms have the problem of dispersing responsibility to researchers, developers, and experts for constructing a feature set to correctly identify objects [1][3]. However, considering that computers default to recognizing an image as a matrix of varying pixel densities, the developers of a Computer Vision feature set are constrained to identifying features that can predict images based off pixel densities in a matrix [3]. Human-developed object classification algorithms using pixel density features are not intuitive for uniquely shaped or structured objects.
 
@@ -99,11 +105,13 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 
 **Controller** - instantiated whenever a scan occurs, and responsible for passing parameters to ImP as well as passing ImP's output back to whatever called it; additionally, also responsible for interacting with the database controller to persist the results
 
-**Database Controller** (DB Controller) - abstracts calls to the database for the controller
+**Internal Storage** - abstracts and handles storage of serialized information locally in an application associated directory
+
+**External Communication** - abstracts and handles sending of information via HTTP out of the embedded system
 
 **Server** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
 
-**Web App** - serves as a human-friendly, graphical interface to the scanning capabilities of the ImP; queries the database directly instead of going through the database controller
+**Web App** - serves as a human-friendly graphical interface to send an image to the Event Handler for processing, thus as a human-operator-visible entry point for the scanning capabilities of the ImP; also serving as a human-friendly graphical interface to display the results of the processing, the web app queries the database directly instead of going through the database controller
 
 ### User Interaction/Experience
 Human user interaction will occur through the web application, providing parameters or image(s) for the ImP to run with as well as configuration containing a target for persistent storage to store resulting information with. 
@@ -164,17 +172,16 @@ TODO: Andrew
 * Attitude Accuracy: degrees from actual relative axis
 * Search Accuracy: percent of correctly finding AeroCube in image
 
-## System Models: Contexts, Sequences, Behavioral/UML, State
+## System Models
 ### UML Diagram
 TODO: Andrew, Gustavo
-### Use Cases
-TODO: 
-### Sequences
+### Use Cases and Operators
+TODO: Alex
+### System Sequence Diagram
 TODO: Eric
 ### Event Response
 TODO: Eric
 ### System State
-### Classes/Objects
 * **AeroCube Marker** - a fiducial marker placed on the side of an AeroCube to allow for AeroCube identification and pose estimation
 * **AeroCube Event** - a message regarding a request, response, or state that can be passed between different functional components to initiate data flow
    * Different derived classes signify what kind of event is being handled (e.g., an Image Event versus a Response Event)
