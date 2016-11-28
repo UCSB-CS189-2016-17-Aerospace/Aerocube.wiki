@@ -187,10 +187,21 @@ TODO: Eric
    * [Webpack Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/blob/master/internals/webpack/webpack.test.babel.js)
 
 ### Metrics
-* Speed: pictures per second
-* Processing Time: time required to complete processing a single image as well as storing and returning results
-* Attitude Accuracy: degrees from actual relative axis
-* Search Accuracy: percent of correctly finding AeroCube in image
+* **Latency**
+   * Milliseconds from EventHandler sending ImageEvent to controller to receiving final, successful ReponseEvent
+   * Milliseconds from EventHandler sending improper event to controller to receiving first error message
+* **Image Processing Speed**
+   * Milliseconds from ImageProcessor instantiation to when it can return AeroCube IDs
+   * Milliseconds from ImageProcessor instantiation to when it can return AeroCube attitudes
+* **Attitude Accuracy**
+   * Percent error of attitude on relative axis
+* **Search Accuracy**
+   * Percent error of correctly identifying AeroCubes
+* **Distance Accuracy**
+   * Percent error of distance from original AeroCube
+* **Power Consumption** 
+   * Idle power consumption in watts
+   * Active power consumption in watts
 
 ## System Models
 ### UML Diagram
