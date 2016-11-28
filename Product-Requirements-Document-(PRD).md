@@ -16,7 +16,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 2. [System Architecture Overview](#system-architecture-overview)
    * [High-Level Diagram](#high-level-diagram)
    * [Components](#components)
-   * [User Interaction/Experience](#user-interactionexperience)
+   * [User Interaction and Design](#user-interaction-and-design)
 3. [Requirements (Functional & Non-Functional)](#requirements-functional--non-functional)
    * [Functional](#functional)
    * [Non-Functional](#non-functional)
@@ -26,7 +26,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
 4. [System Models](#system-models)
    * [UML Diagram](#uml-diagram)
    * [Use Cases and Operators](#use-cases-and-operators)
-   * [Primary Flow System Sequence Diagram](#system-sequence-diagram)
+   * [System Sequence Diagram (Primary Flow)](#system-sequence-diagram)
    * [System State](#system-state)
 5. [Appendices](#appendices)
    * [Disambiguation](#disambiguation)
@@ -113,25 +113,31 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 
 **Web App** - serves as a human-friendly graphical interface to send an image to the Event Handler for processing, thus as a human-operator-visible entry point for the scanning capabilities of the ImP; also serving as a human-friendly graphical interface to display the results of the processing, the web app queries the database directly instead of going through the database controller
 
-### User Interaction/Experience
+### User Interaction and Design
 Human user interaction will occur through the web application, providing parameters or image(s) for the ImP to run with as well as configuration containing a target for persistent storage to store resulting information with. 
 
 TODO: Eric
 
 ## Requirements (Functional & Non-Functional)
 ### Functional
-* Given an image, the program should be able to identify fiducial markers (placed on AeroCubes)
-* Having identified a fiducial marker, the program should be able to read the ID of the AeroCube encoded by the marker
-* Having identified a fiducial marker, the program should be able to calculate relative attitude and position
-* Web app interface will allow for access to the image scanner, especially for testing and monitoring
+* Given an image, the program running on the embedded system should be able to identify fiducial markers (placed on AeroCubes)
+* Having identified a fiducial marker, the program running on the embedded system should be able to read the ID of the AeroCube encoded by the marker
+* Having identified a fiducial marker, the program running on the embedded system should be able to calculate relative attitude
+* Having identified a fiducial marker, the program running on the embedded system should be able to calculate relative position
+* Having processed an image that may or may not contain fiducial markers, the program running on the embedded system should be able to store the resulting information locally
+* Having processed an image that may or may not contain fiducial markers, the program running on the embedded system should be able to send the resulting information via some communication method to another network connected entity
+* Web app interface will emulate an external system that gives the program running on the embedded system an image to process
+* Web app interface will require a user login to prevent unauthorized access to the program running on the embedded system
+* Web app interface will display information to provide a human with useful metrics about past runs
 
 ### Non-Functional
 * Program needs to be able to scan an image and compute information about identified fiducial markers in under 4 seconds
-* Image processing should be able to run under a defined threshold of power consumption
+* Image processing should be able to run under a discrete power consumption restrictions
 
 ## User Types:
   * **Operator**: A person who is engaging with the Aerocube Web App either from a station or shuttle.
   * **External Programmer**: A person with administrative access to the Aerocube device and Aerocube Web App
+  * **Embedded Device System**: The system on the black-box embedded device upon (theoretically other processes running on an Aerocube picosatellite, in development: mocked by the WebApp)
 
 ### User Stories / Use Cases ###
 * **User Story**: As an operator, I want to see what items the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
