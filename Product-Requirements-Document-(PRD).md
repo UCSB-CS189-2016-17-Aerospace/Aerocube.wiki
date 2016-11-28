@@ -1,4 +1,4 @@
-# Awesome Team Project Name Here – Product Requirements Document (PRD)
+# ArGus – Product Requirements Document (PRD)
 **Team Name**: Your Fire Nation
 
 **Authors**: Alex Thielk, Andrew Tran, Angel Ortega, Eric Swenson, Gustavo Cornejo
@@ -275,37 +275,7 @@ https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/commit/145dd6844
 ### UML Diagram
 <a href="https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png">![UML Diagram](https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png)</a>
 ### Component APIs
-#### _Event Handler API (Flask)_
-This part of the documentation covers all the interfaces of the Flask Server:
-
-**/api/uploadImage**  
-**Method:**
-GET  
-**Params:**  
-None
-
-**Success Response**
-```
-Code: 200    
-Content: {'server status': 'server is up and running'}
-```
-
-**/api/uploadImage**  
-**Method:**
-POST  
-**Params:**  
-photo = [string of file name] _required_
-
-**Success Response**
-```
-Code: 200
-Content: {'upload status' : 'file upload sucessful'}
-```
-
-**Sample Call:**
-```
-$ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:5000/api/uploadImage
-```
+#### [_Event Handler API (Flask)_](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/flaskServer/README.md)
 #### [_External Communication_](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/externalComm/README.md)
 #### [_Internal Storage_](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/dataStorage/README.md)
 ### System Sequence Diagram
