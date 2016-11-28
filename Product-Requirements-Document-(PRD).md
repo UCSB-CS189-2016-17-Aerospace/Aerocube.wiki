@@ -149,11 +149,12 @@ TODO: Eric
    * Acceptance case: interface on web app should include option to view original image and ImP output simultaneously (e.g., either on adjacent displays, or with information overlaid on image)
    * Precondition tests: [Load an image prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/imageProcessingInterface.py)
 * **User Story**: As an external program, be able to authenticate and gain permissions from AeroCube
-   * Acceptance case: External Program can communicate with the AeroCube ([commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/62f48744d624296c40004a098092d688e6e8a86f))
+   * Acceptance case: [External Program can communicate with the AeroCube](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/62f48744d624296c40004a098092d688e6e8a86f)
 * **User Story**: As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan so that I can learn information about scanned/nearby AeroCubes
    * Acceptance case: controller API should allow for other programs to call it with parameters
 * **User Story**: As an operator, I want to be able to log-in to the webapp to access its control and information displaying UX
-   * Acceptance case: the web app should not offer any UI/UX relating to the cube-sat information or controls unless a user is authenticated. 
+   * Acceptance case: [the web app should not offer any UI/UX relating to the cube-sat information or controls unless a user is authenticated](
+https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/commit/145dd6844e129b0bf96b71c65ec141e213fbd2ec)
 * **User Story**: As an operator, I want to use the web-app to access information and be able to modify settings/parameters so that I can have an interface to the AeroCube's scanning capabilities
    * Acceptance case: web app should allow an operator to modify controller settings/parameters
    * Precondition tests: [Database access store test](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/blob/master/app/tests/store.test.js),  
@@ -164,11 +165,11 @@ TODO: Eric
 * **User Story**: As an operator, I want to use the web-app to view the database and visualize statics through graphs and charts so that I can have a better understanding of the AeroCube scan results
    * Acceptance case: web app should have interface for operator to view database information in visually appealing way
 * **User Story**: As an operator, I want to store the results of a scan off the AeroCube so I can access the data even when AeroCube is hibernating  
-   * Acceptance case: after a scan the results should be saved to a database off of the AeroCube ([commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/f5befb56503269dd40f9bc531c3bb103e3b10778))
+   * Acceptance case: [after a scan the results should be saved to a database off of the AeroCube](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/f5befb56503269dd40f9bc531c3bb103e3b10778)
 * **User Story**: As an operator, I want to store the results of a scan on the AeroCube so I can access the data internally.  
-   * Acceptance case: after a scan the results should be saved to a database off of the AeroCube ([commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/c9e532fbb887a91e7b02c9503b650c8b33d9047c))
+   * Acceptance case: [after a scan the results should be saved to a database off of the AeroCube](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/c9e532fbb887a91e7b02c9503b650c8b33d9047c)
 * **User Story**: As an operator, I want to store the results of a scan off the AeroCube so I can access the data even when AeroCube is hibernating  
-   * Acceptance case: after a scan the results should be saved to a database off of the AeroCube ([commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/f5befb56503269dd40f9bc531c3bb103e3b10778))
+   * Acceptance case: [after a scan the results should be saved to a database off of the AeroCube](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/f5befb56503269dd40f9bc531c3bb103e3b10778)
 * **User Story**: As an embedded system on the AeroCube I would like to send a low power signal and go into power save mode
    * Acceptance case: Upon receiving powerOffEvent save state and stop program 
 * **User Story**: As an operator, I want to use the webapp to draw the detected boundaries of a fiducial marker
