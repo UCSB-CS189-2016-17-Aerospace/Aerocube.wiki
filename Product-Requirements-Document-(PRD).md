@@ -253,7 +253,6 @@ https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/commit/145dd6844
 * [IPC Prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/ipcProto)
 * [WebApp](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp)
    * [Alert Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/tree/master/app/components/Alert/tests)
-   * [Webpack Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/blob/master/internals/webpack/webpack.test.babel.js)
 
 ### Metrics
 * **Latency**
