@@ -304,7 +304,6 @@ $ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:50
    * [OpenSSL](https://openssl.org) - Ad-hoc SSL implementation for 
 * Image Processing
    * [ArUco](https://www.uco.es/investiga/grupos/ava/node/26) - fiducial marker library in C++ with [pose estimation](https://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
-   * [Python ArUco](https://github.com/fehlfarbe/python-aruco) - Python wrappers for ArUco library
 * GPU Computation
    * [NVIDIA CUDA](https://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
    * [PyCUDA](https://developer.nvidia.com/pycuda) - Python wrapper for CUDA functions with [minimal overhead](https://pypi.python.org/pypi/pycuda)
