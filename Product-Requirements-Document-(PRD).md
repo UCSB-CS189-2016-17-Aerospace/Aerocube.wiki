@@ -238,10 +238,6 @@ Content: {'upload status' : 'file upload sucessful'}
 ```
 $ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:5000/api/uploadImage
 ```
-
-TODO: Andrew, Gustavo
-### Use Cases and Operators
-TODO: Eric
 ### System Sequence Diagram
 <a href="https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png">![System Sequence Diagram](https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png)</a>
 ### System State
