@@ -166,8 +166,24 @@ TODO: Eric
    * Acceptance case: after a scan the results should be saved to a database off of the AeroCube
     
 ### Prototyping Code/Tests
-
-TODO: Andrew
+* [Data Storage](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/dataStorage)
+   * [Data Storage Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/dataStorage/dataStorageTests.py)
+* [External Communication](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/externalComm)
+   * [External Communication Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/externalComm/commClassTest.py)
+* [Image Processing](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP)
+   * [Fiducial Marker Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/fiducialMarkerModule/testFiducialMarker.py)
+   * [AeroCube Marker Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/testAerocubeMarker.py)
+   * [Camera Calibration Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/testCameraCalibration.py)
+   * [Image Processor Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/testImageProcessingInterface.py)
+* [Event Handler](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/eventClass)
+   * [AeroCube Event Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/eventClass/testAeroCubeEvent.py)
+   * [Bundle Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/eventClass/testBundle.py)
+   * [Event Handler Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/eventClass/testEventHandler.py)
+   * [TCP Client Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/flaskServer/testTCPclient.py)
+* [IPC Prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/ipcProto)
+* [WebApp](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp)
+   * [Alert Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/tree/master/app/components/Alert/tests)
+   * [Webpack Tests](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/blob/master/internals/webpack/webpack.test.babel.js)
 
 ### Metrics
 * Speed: pictures per second
