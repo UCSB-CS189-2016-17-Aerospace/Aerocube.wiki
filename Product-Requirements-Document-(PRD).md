@@ -194,14 +194,47 @@ TODO: Eric
 
 ## System Models
 ### UML Diagram
-TODO: Andrew, Gustavo
+<a href="https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png">![UML Diagram](https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png)</a>
 ### Component APIs
+#### Event Handler API (Flask)
+This part of the documentation covers all the interfaces of the Flask Server:
+
+**/api/uploadImage**  
+**Method:**
+GET  
+**Params:**  
+None
+
+**Success Response**
+```
+Code: 200    
+Content: {'server status': 'server is up and running'}
+```
+
+**/api/uploadImage**  
+**Method:**
+POST  
+**Params:**  
+photo = [string of file name] _required_
+
+**Success Response**
+```
+Code: 200
+Content: {'upload status' : 'file upload sucessful'}
+```
+
+**Sample Call:**
+```
+$ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:5000/api/uploadImage
+```
+
 TODO: Andrew, Gustavo
 ### Use Cases and Operators
 TODO: Eric
 ### System Sequence Diagram
-TODO: Alex
+<a href="https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png">![System Sequence Diagram](https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png)</a>
 ### System State
+<a href="https://photos.smugmug.com/Other/Unsorted/i-wKPjt9H/0/O/PRDv2FSMD.png">![Finite State Machine Diagram](https://photos.smugmug.com/Other/Unsorted/i-wKPjt9H/0/O/PRDv2FSMD.png)</a>
 
 ## Appendices
 ### Disambiguation
