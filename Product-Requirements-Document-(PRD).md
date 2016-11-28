@@ -133,11 +133,12 @@ TODO: Eric
 ### Non-Functional
 * Program needs to be able to scan an image and compute information about identified fiducial markers in under 4 seconds
 * Image processing should be able to run under a discrete power consumption restrictions
+* The Web app interface will be aesthetically pleasing and have a coherent, unified design when displaying information to an operator
 
 ## User Types:
-  * **Operator**: A person who is engaging with the Aerocube Web App either from a station or shuttle.
+  * **Operator**: A person who is engaging with the Aerocube Web App, potentially from a station or shuttle
   * **External Programmer**: A person with administrative access to the Aerocube device and Aerocube Web App
-  * **Embedded Device System**: The system on the black-box embedded device upon (theoretically other processes running on an Aerocube picosatellite, in development: mocked by the WebApp)
+  * **Embedded Device System**: The system or programs running on the embedded device that the program runs on
 
 ### User Stories / Use Cases ###
 * **User Story**: As an operator, I want to see what items the acting AeroCube has scanned in an image so that I can check for the presence of other AeroCubes
@@ -165,10 +166,6 @@ TODO: Eric
    * Acceptance case: after a scan the results should be saved to a database off of the AeroCube
     
 ### Prototyping Code/Tests
-* [Web App](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-WebApp/tree/a6905d92cdc4dc5f81fa67c2d4db768944f92111)
-* [Image Processing](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/tree/0c29eb53614a8bf0e2ff74139958db9c028bb7a3)
-* [Flask Server](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/af5ad1084d18dcbdb671830400e48a51c10d67cf)
-* [IPC Prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/ipcProto)
 
 TODO: Andrew
 
@@ -182,11 +179,11 @@ TODO: Andrew
 ### UML Diagram
 TODO: Andrew, Gustavo
 ### Use Cases and Operators
-TODO: Alex
+TODO: Eric
 ### System Sequence Diagram
-TODO: Eric
+TODO: Alex
 ### Event Response
-TODO: Eric
+TODO: Unknown requirement
 ### System State
 * **AeroCube Marker** - a fiducial marker placed on the side of an AeroCube to allow for AeroCube identification and pose estimation
 * **AeroCube Event** - a message regarding a request, response, or state that can be passed between different functional components to initiate data flow
@@ -205,17 +202,39 @@ TODO: Eric
 * [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1883895)
 
 ### Technologies Employed
-* [Firebase](https://firebase.google.com/docs/database/) - NoSQL database using JSON to persist data
-* [Flask Server](http://flask.pocoo.org/) - lightweight Python server
+* Web Application
+   * Infrastructure
+      * [React.js](https://facebook.github.io/react/) - Library for creating composable views
+      * [Webpack](https://webpack.github.io/) - Dependency bundler, preprocessor, and build tool
+   * State
+      * [Redux](http://redux.js.org/) - Asynchronously handled state store system
+      * [Immutable.js](https://facebook.github.io/immutable-js/) - Immutable objects library
+      * [Reselect](https://github.com/reactjs/reselect) - Efficient composable selectors to quickly determine updates via shallow comparisons of immutable objects
+   * HTTP
+      * [Whatwg-Fetch (Spec)](https://fetch.spec.whatwg.org/) - A standard API for using HTTP Requests with Promises in browser
+      * [Whatwg-Fetch Polyfill](https://github.com/github/fetch) - Wrappers for the Fetch API with polyfills to provide abstracted implementations for browsers that do not adhere to the Fetch spec
+   * UI
+      * [React DropZone](https://github.com/okonet/react-dropzone) - React Component for file selection via OS file browser or drag and drop
+      * [React Scroll](https://github.com/fisshy/react-scroll) - React Library to handle scrolling within a browser
+      * [Flexbox (Spec)](https://www.w3.org/TR/css-flexbox-1/) - CSS specification that simplifies defining relative layouts
+      * [CSSNext](http://cssnext.io/) - CSS Pre-processor to allow for alternate CSS syntax and handle cross-browser CSS compatibility issues
+   * Testing
+      * [Karma](https://karma-runner.github.io/1.0/index.html) - A test runner for Javascript
+      * [Mocha](https://mochajs.org/) - Javascript testing framework
+      * [Enzyme](http://airbnb.io/enzyme/) - A React testing utility
+      * [Chai](http://chaijs.com/) - An assertion library for Javascript
+* Storage
+   * [Firebase](https://firebase.google.com/docs/database/) - NoSQL database using JSON to persist data
+   * [Pickle](https://docs.python.org/3.4/library/pickle.html) - Object serializer native to Python
+* Event Handler
+   * [Flask Server](https://flask.pocoo.org/) - lightweight Python server
+   * [OpenSSL](https://openssl.org) - Ad-hoc SSL implementation for 
 * Image Processing
-   * [Chilitags](https://github.com/chili-epfl/chilitags) - robust fiducial marker library in C++ with pose estimation
-   * [ArUco](http://www.uco.es/investiga/grupos/ava/node/26) - fiducial marker library in C++ with [pose estimation](http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
+   * [ArUco](https://www.uco.es/investiga/grupos/ava/node/26) - fiducial marker library in C++ with [pose estimation](https://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
    * [Python ArUco](https://github.com/fehlfarbe/python-aruco) - Python wrappers for ArUco library
 * GPU Computation
-   * [NVIDIA CUDA](http://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
+   * [NVIDIA CUDA](https://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
    * [PyCUDA](https://developer.nvidia.com/pycuda) - Python wrapper for CUDA functions with [minimal overhead](https://pypi.python.org/pypi/pycuda)
-
-TODO: Eric
 
 ### Glossary / Style Guide
 Glossary of brief descriptions for important terms used in this project that also doubles as a style guide. Further documentation (both in code comments, other wiki pages, or elsewhere) should try to adhere to any style precedents set in this section.
