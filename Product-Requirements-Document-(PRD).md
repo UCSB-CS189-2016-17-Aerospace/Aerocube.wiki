@@ -147,9 +147,9 @@ TODO: Eric
    * Precondition tests: [Identify marker in a single frame image prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/tree/master/imageProcessing)
 * **User Story**: As an operator, I want to view the results of a scan as well as the image input to the scan so that I can visually compare the input and output of the program
    * Acceptance case: interface on web app should include option to view original image and ImP output simultaneously (e.g., either on adjacent displays, or with information overlaid on image)
-   * Precondition tests: [Load an image prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/imageProcessingInterface.py), 
+   * Precondition tests: [Load an image prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube-ImP/blob/master/imageProcessing/imageProcessingInterface.py)
 * **User Story**: As an external program, be able to authenticate and gain permissions from AeroCube
-   * Acceptance case: External Program can communicate with the AeroCube [commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/62f48744d624296c40004a098092d688e6e8a86f)
+   * Acceptance case: External Program can communicate with the AeroCube ([commit](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/commit/62f48744d624296c40004a098092d688e6e8a86f))
 * **User Story**: As an external program, given authentication and/or other permissions, I want to be able to initiate a new scan so that I can learn information about scanned/nearby AeroCubes
    * Acceptance case: controller API should allow for other programs to call it with parameters
 * **User Story**: As an operator, I want to be able to log-in to the webapp to access its control and information displaying UX
