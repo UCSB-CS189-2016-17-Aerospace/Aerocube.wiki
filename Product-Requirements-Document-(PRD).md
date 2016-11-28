@@ -25,6 +25,7 @@ As specified by the [lecture slides](https://capstone.cs.ucsb.edu/cs189a/lecture
    * [Metrics](#metrics)
 4. [System Models](#system-models)
    * [UML Diagram](#uml-diagram)
+   * [Component APIs](#component-apis)
    * [Use Cases and Operators](#use-cases-and-operators)
    * [System Sequence Diagram (Primary Flow)](#system-sequence-diagram)
    * [System State](#system-state)
@@ -194,12 +195,12 @@ TODO: Eric
 ## System Models
 ### UML Diagram
 TODO: Andrew, Gustavo
+### Component APIs
+TODO: Andrew, Gustavo
 ### Use Cases and Operators
 TODO: Eric
 ### System Sequence Diagram
 TODO: Alex
-### Event Response
-TODO: Unknown requirement
 ### System State
 
 ## Appendices
