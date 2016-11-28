@@ -115,9 +115,57 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 **Web App** - serves as a human-friendly graphical interface to send an image to the Event Handler for processing, thus as a human-operator-visible entry point for the scanning capabilities of the ImP; also serving as a human-friendly graphical interface to display the results of the processing, the web app queries the database directly instead of going through the database controller
 
 ### User Interaction and Design
-Human user interaction will occur through the web application, providing parameters or image(s) for the ImP to run with as well as configuration containing a target for persistent storage to store resulting information with. 
+Human user interaction will occur through the web application where an authenticated user can upload an image for the program running on the embedded system to search for fiducial markers within. A user may also use a dashboard to view stats, charts, and logs about the program running on the embedded device. 
 
-TODO: Eric
+**Login Wireframe**  
+The initial design was a simple bare-bones login page with email and password fields and a login button
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-8rkGncX/0/O/login-wireframe.jpg">![LoginWireframe](https://photos.smugmug.com/Other/Unsorted/i-8rkGncX/0/O/login-wireframe.jpg)</a>
+
+**Login Page**  
+Upon implementation, the Login Page was also given an option for showing or re-hiding the password field
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-srLJtnW/0/3815x2146/screenshot-login-3815x2146.jpg">![LoginPage](https://photos.smugmug.com/Other/Unsorted/i-srLJtnW/0/3815x2146/screenshot-login-3815x2146.jpg)</a>
+
+**Login Failure and Show Password**  
+Upon supplying invalid credentials, an alert will fade-in and express a human-readable error code
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-gphgFdX/0/3815x2146/screenshot-login-err-3815x2146.jpg">![LoginFailure](https://photos.smugmug.com/Other/Unsorted/i-gphgFdX/0/3815x2146/screenshot-login-err-3815x2146.jpg)</a>
+
+**Login Success**  
+Upon supplying valid credentials, an alert will fade-in and express a human-readable success message
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-L3MHdJw/0/3815x2146/screenshot-login-success-3815x2146.jpg">![LoginSuccess](https://photos.smugmug.com/Other/Unsorted/i-L3MHdJw/0/3815x2146/screenshot-login-success-3815x2146.jpg)</a>
+
+**Upload Wireframe**  
+The initial wireframe for the Upload Page contains a bare-bones form with a drag and drop area for selecting an image.
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-CSNpJxz/0/O/upload-wireframe.jpg">![UploadWireframe](https://photos.smugmug.com/Other/Unsorted/i-CSNpJxz/0/O/upload-wireframe.jpg)</a>
+
+**Upload Page**  
+The implemented of the Upload Page does not display an upload button until an image is selected by either a drag and drop or clicking the drag and drop area to open the OS file browser.
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-qQKpvwz/0/3815x2146/screenshot-upload-3815x2146.jpg">![UploadPage](https://photos.smugmug.com/Other/Unsorted/i-qQKpvwz/0/3815x2146/screenshot-upload-3815x2146.jpg)</a>
+
+**Drag and Drop Images or Open OS File Browser**  
+Images can be dragged and dropped into the area.
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-vvfftjp/0/3815x2145/screenshot-upload-drag-3815x2145.jpg">![DragPicture](https://photos.smugmug.com/Other/Unsorted/i-vvfftjp/0/3815x2145/screenshot-upload-drag-3815x2145.jpg)</a>
+
+**Image Selection Successful**  
+Upon an image successfully loading into the browser, an alert fades in with a success message.
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-vG2n9vX/0/3815x2146/screenshot-upload-processed-3815x2146.jpg">![ImageProcessed](https://photos.smugmug.com/Other/Unsorted/i-vG2n9vX/0/3815x2146/screenshot-upload-processed-3815x2146.jpg)</a>
+
+**Image Uploading Alert**  
+When taking actions such as pressing the 'Upload Image' button or dragging an image into the selection area, an alert will fade-in containing information about the actions being taken.
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-Z2r7p8f/0/3815x2146/screenshot-upload-uploading-3815x2146.jpg">![ImageUploading](https://photos.smugmug.com/Other/Unsorted/i-Z2r7p8f/0/3815x2146/screenshot-upload-uploading-3815x2146.jpg)</a>
+
+**Dashboard Wireframe**  
+The dashboard wireframe is designed around a card-based system of charts, text, and images. This is also intended to contain a log on the right side of the screen and a navigation bar on the left side of the page. 
+
+<a href="https://photos.smugmug.com/Other/Unsorted/i-HwGKDF6/0/O/dashboard-wireframe.jpg">![DashboardWireframe](https://photos.smugmug.com/Other/Unsorted/i-HwGKDF6/0/O/dashboard-wireframe.jpg)</a>
 
 ## Requirements (Functional & Non-Functional)
 ### Functional
