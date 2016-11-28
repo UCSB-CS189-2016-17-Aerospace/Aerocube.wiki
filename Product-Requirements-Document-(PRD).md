@@ -207,7 +207,7 @@ TODO: Eric
 ### UML Diagram
 <a href="https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png">![UML Diagram](https://photos.smugmug.com/Other/Unsorted/i-QWrx8qb/0/O/PRDv2UMLD.png)</a>
 ### Component APIs
-#### Event Handler API (Flask)
+#### _Event Handler API (Flask)_
 This part of the documentation covers all the interfaces of the Flask Server:
 
 **/api/uploadImage**  
@@ -238,6 +238,8 @@ Content: {'upload status' : 'file upload sucessful'}
 ```
 $ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:5000/api/uploadImage
 ```
+#### _External Communication_
+#### _Internal Storage_
 ### System Sequence Diagram
 <a href="https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png">![System Sequence Diagram](https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png)</a>
 ### System State
