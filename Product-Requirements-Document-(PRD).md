@@ -238,7 +238,7 @@ Content: {'upload status' : 'file upload sucessful'}
 ```
 $ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:5000/api/uploadImage
 ```
-#### _External Communication_
+#### [_External Communication_](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/blob/master/externalComm/README.md)
 #### _Internal Storage_
 ### System Sequence Diagram
 <a href="https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png">![System Sequence Diagram](https://photos.smugmug.com/Other/Unsorted/i-jt26Hmn/0/O/PRDv2SSD.png)</a>
