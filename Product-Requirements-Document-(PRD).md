@@ -108,6 +108,8 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 ### User Interaction/Experience
 Human user interaction will occur through the web application, providing parameters or image(s) for the ImP to run with as well as configuration containing a target for persistent storage to store resulting information with. 
 
+TODO: Eric
+
 ## Requirements (Functional & Non-Functional)
 ### Functional
 * Given an image, the program should be able to identify fiducial markers (placed on AeroCubes)
@@ -154,6 +156,8 @@ Human user interaction will occur through the web application, providing paramet
 * [Flask Server](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/af5ad1084d18dcbdb671830400e48a51c10d67cf)
 * [IPC Prototype](https://github.com/UCSB-CS189-2016-17-Aerospace/Aerocube/tree/master/ipcProto)
 
+TODO: Andrew
+
 ### Metrics
 * Speed: pictures per second
 * Processing Time: time required to complete processing a single image as well as storing and returning results
@@ -161,9 +165,14 @@ Human user interaction will occur through the web application, providing paramet
 * Search Accuracy: percent of correctly finding AeroCube in image
 
 ## System Models: Contexts, Sequences, Behavioral/UML, State
+### UML Diagram
+TODO: Andrew, Gustavo
 ### Use Cases
+TODO: 
 ### Sequences
+TODO: Eric
 ### Event Response
+TODO: Eric
 ### System State
 ### Classes/Objects
 * **AeroCube Marker** - a fiducial marker placed on the side of an AeroCube to allow for AeroCube identification and pose estimation
@@ -192,6 +201,8 @@ Human user interaction will occur through the web application, providing paramet
 * GPU Computation
    * [NVIDIA CUDA](http://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
    * [PyCUDA](https://developer.nvidia.com/pycuda) - Python wrapper for CUDA functions with [minimal overhead](https://pypi.python.org/pypi/pycuda)
+
+TODO: Eric
 
 ### Glossary / Style Guide
 Glossary of brief descriptions for important terms used in this project that also doubles as a style guide. Further documentation (both in code comments, other wiki pages, or elsewhere) should try to adhere to any style precedents set in this section.
