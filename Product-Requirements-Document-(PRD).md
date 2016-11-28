@@ -303,6 +303,7 @@ $ curl -F photo=@/Users/gustavo/Desktop/pictureForUpload.png http://127.0.0.1:50
    * [Flask Server](https://flask.pocoo.org/) - lightweight Python server
    * [OpenSSL](https://openssl.org) - Ad-hoc SSL implementation for 
 * Image Processing
+   * [OpenCV](http://opencv.org/) - Open Computer Vision library, with Python bindings
    * [ArUco](https://www.uco.es/investiga/grupos/ava/node/26) - fiducial marker library in C++ with [pose estimation](https://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
 * GPU Computation
    * [NVIDIA CUDA](https://www.nvidia.com/object/cuda_home_new.html) - parallel computing platform
