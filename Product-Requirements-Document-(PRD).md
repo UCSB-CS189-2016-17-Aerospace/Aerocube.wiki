@@ -110,7 +110,7 @@ Now, alternative approaches to predict behavior from pixel densities exist. A su
 
 **External Communication** - abstracts and handles sending of information via HTTP out of the embedded system
 
-**Server** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
+**Event Handler** - accepts requests (e.g., images and parameters) from the web app and forwards them to the controller; serves in place of other components on the Jetson, which would be interacting with the controller in practice
 
 **Web App** - serves as a human-friendly graphical interface to send an image to the Event Handler for processing, thus as a human-operator-visible entry point for the scanning capabilities of the ImP; also serving as a human-friendly graphical interface to display the results of the processing, the web app queries the database directly instead of going through the database controller
 
