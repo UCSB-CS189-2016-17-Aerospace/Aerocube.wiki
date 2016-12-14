@@ -1,3 +1,6 @@
+## Ask Ubuntu Post
+* http://askubuntu.com/questions/860496/ubuntu-14-04-install-hangs-at-preparing-to-install-ubuntu
+
 ## UEFI Information
 * [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
 * [Ubuntu UEFI Installation Instructions](https://help.ubuntu.com/community/UEFI)
