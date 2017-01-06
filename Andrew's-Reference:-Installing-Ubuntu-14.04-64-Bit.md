@@ -16,6 +16,9 @@
 * Run ```sudo update-grub``` when running Ubuntu to update GRUB with Windows bootloader entries
 
 # Useful Links
+### Dual-Boot Post-Install Links
+* http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html
+
 ### UEFI Information
 * [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
 * [Ubuntu UEFI Installation Instructions](https://help.ubuntu.com/community/UEFI)
