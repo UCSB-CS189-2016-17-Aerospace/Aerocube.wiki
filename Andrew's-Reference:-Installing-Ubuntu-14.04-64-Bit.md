@@ -7,6 +7,7 @@
 
 ### Installing Ubuntu
 * Disconnect /dev/sda and /dev/sdb (Windows drives) from power and SATA ports
+   * http://unix.stackexchange.com/questions/12414/disconnecting-drives-for-dual-boot-installation
 * Run installation, using "Something Else" and formatting remaining SSD as such:
    * Create [EFI System Partition](https://help.ubuntu.com/community/UEFI#Creating_an_EFI_System_Partition)
    * Create swap room (8 GB to match RAM) -- acts as pseudo-RAM when actual RAM used up; also enables hibernation
