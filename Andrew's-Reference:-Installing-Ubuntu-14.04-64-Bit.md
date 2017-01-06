@@ -1,22 +1,37 @@
-## Ask Ubuntu Post
+# Steps Taken
+### Ask Ubuntu Post
 * http://askubuntu.com/questions/860496/ubuntu-14-04-install-hangs-at-preparing-to-install-ubuntu
 
-## UEFI Information
+### Ubuntu Forums Post
+* https://ubuntuforums.org/showthread.php?t=2348441
+
+### Installing Ubuntu
+* Disconnect /dev/sda and /dev/sdb (Windows drives) from power and SATA ports
+* Run installation, using "Something Else" and formatting remaining SSD as such:
+   * Create [EFI System Partition](https://help.ubuntu.com/community/UEFI#Creating_an_EFI_System_Partition)
+   * Create swap room (8 GB to match RAM) -- acts as pseudo-RAM when actual RAM used up; also enables hibernation
+   * Create ext4 partition mounted at "/"
+* After successful installation, shutdown computer and reconnect /dev/sda and /dev/sdb
+* Run ```sudo update-grub``` when running Ubuntu to update GRUB with Windows bootloader entries
+
+# Useful Links
+### UEFI Information
 * [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
 * [Ubuntu UEFI Installation Instructions](https://help.ubuntu.com/community/UEFI)
 
-## Getting Past Black Screen
+### Getting Past Black Screen
 * [Ask Ubuntu Extensive Guide](http://askubuntu.com/questions/162075/my-computer-boots-to-a-black-screen-what-options-do-i-have-to-fix-it)
 * [Set option nomodeset](http://support.reliablesite.net/kb/a240/how-to-set-nomodeset-into-the-grub-bootloader-debian-and-ubuntu-intel-core-i7-3770.aspx)
 
-## Getting Past "Preparing to install Ubuntu"
+### Getting Past "Preparing to install Ubuntu"
 * [Ubuntu 12.04 LTS Got freezing while preparing to install](http://askubuntu.com/questions/252292/ubuntu-12-04-lts-got-freezing-while-preparing-to-install)
 
-## Device-Specific Links
+### Device-Specific Links
 * [Cannot boot Ubuntu with Asus Z87-pro/samsung ssd](https://ubuntuforums.org/showthread.php?t=2158738)
 * [Ubuntu 14.04.03 blank screen on install (Nvidia 970 Graphics Card)](http://askubuntu.com/questions/718347/ubuntu-14-04-03-blank-screen-on-install-nvidia-970-graphics-card)
 
-## Syslog When Hanging at "Preparing to install Ubuntu"
+# Appendix
+### Syslog When Hanging at "Preparing to install Ubuntu"
 ```
 Dec 13 01:51:43 ubuntu ubiquity[4098]: switched to page prepare
 Dec 13 01:51:45 ubuntu ubiquity[4098]: debconffilter_done: ubi-prepare (current: ubi-prepare)
