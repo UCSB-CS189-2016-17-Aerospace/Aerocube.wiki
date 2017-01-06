@@ -20,6 +20,7 @@
 * http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html
 * http://askubuntu.com/questions/223501/ubuntu-gets-stuck-in-a-login-loop
    * Requires Secure Boot disabled
+* http://askubuntu.com/questions/508029/ubuntu-14-04-stuck-on-shutdown
 
 ### UEFI Information
 * [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
