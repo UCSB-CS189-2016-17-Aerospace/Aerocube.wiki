@@ -15,6 +15,16 @@
 * After successful installation, shutdown computer and reconnect /dev/sda and /dev/sdb
 * Run ```sudo update-grub``` when running Ubuntu to update GRUB with Windows bootloader entries
 
+### Installing Libraries
+* Python
+   * ```sudo apt-get install python3-pip```
+   * ```sudo pip3 install -r requirements.txt```
+* JetPack for L4T
+   * ```sudo apt-get install  libglew-dev libcheese7 libcheese-gtk23 libclutter-gst-2.0-0 libcogl15 libclutter-gtk-1.0-0 libclutter-1.0-0  xserver-xorg-input-all```
+      * http://askubuntu.com/questions/588695/cant-install-libglew-dev-because-libcheese-and-libclutter-dont-have-the-requir
+   * Checked off (in JetPack) VisionWorks Pack on Host; CUDA Toolkit for Ubuntu 14.04
+* OpenCV
+
 # Useful Links
 ### Dual-Boot Post-Install Links
 * http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html
