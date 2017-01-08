@@ -32,6 +32,9 @@ d=OFF -DBUILD_opencv_cvv=OFF -DBUILD_opencv_datasets=OFF -DBUILD_opencv_dnn=OFF 
 UILD_opencv_ximgproc=OFF -DBUILD_opencv_xobjdetect=OFF -DBUILD_opencv_xphoto=OFF  ..``` from within build directory
        * May need to manually download ippicv -- https://github.com/opencv/opencv/issues/5973
    * ```make -j5```
+   * ```ln -s /usr/local/lib/python3.4/dist-packages/cv2.so /usr/local/lib/opencv/build/lib/python3/cv2.cpython-34m.so```
+       * http://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory
+* Configuring PyCharm
 
 # Useful Links
 ### Dual-Boot Post-Install Links
