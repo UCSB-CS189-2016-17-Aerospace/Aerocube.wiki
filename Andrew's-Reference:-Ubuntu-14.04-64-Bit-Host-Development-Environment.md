@@ -47,6 +47,9 @@ UILD_opencv_ximgproc=OFF -DBUILD_opencv_xobjdetect=OFF -DBUILD_opencv_xphoto=OFF
 * [UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface)
 * [Ubuntu UEFI Installation Instructions](https://help.ubuntu.com/community/UEFI)
 
+### LightDM Freezing
+* http://jiakaizhang.com/fix-frozen-after-login-in-ubuntu-14-04/
+
 ### Getting Past Black Screen
 * [Ask Ubuntu Extensive Guide](http://askubuntu.com/questions/162075/my-computer-boots-to-a-black-screen-what-options-do-i-have-to-fix-it)
 * [Set option nomodeset](http://support.reliablesite.net/kb/a240/how-to-set-nomodeset-into-the-grub-bootloader-debian-and-ubuntu-intel-core-i7-3770.aspx)
