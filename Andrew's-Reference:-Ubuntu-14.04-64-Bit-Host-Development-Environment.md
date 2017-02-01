@@ -37,6 +37,18 @@ UILD_opencv_ximgproc=OFF -DBUILD_opencv_xobjdetect=OFF -DBUILD_opencv_xphoto=OFF
    * https://devtalk.nvidia.com/default/topic/983098/jetson-tx1/opencv-3-1-with-usb-camera-support/
 * Configuring PyCharm
 
+### Anaconda
+* Python and package manager (they have an opencv3!?)
+* Download [anaconda3](https://www.continuum.io/downloads#linux)
+* After installation:
+```
+conda install python=3.4 # force conda to use 3.4; this could probably be done with venvs, but ... *shrug*
+conda install accelerate
+```
+* Note that the anaconda3 python interpreter will not draw packages from ```/usr/local/lib/python-3.4/```, but its own directory
+   * Sets ```python``` to be ```/home/$USER/anaconda3/bin/python``` with own packages
+   * Make sure to move ```cv2.so``` to ```/home/$USER/anaconda3/lib/python3.4/site-packages/```
+
 # Useful Links
 ### Dual-Boot Post-Install Links
 * http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html
