@@ -49,6 +49,14 @@ conda install accelerate
    * Sets ```python``` to be ```/home/$USER/anaconda3/bin/python``` with own packages
    * Make sure to move ```cv2.so``` to ```/home/$USER/anaconda3/lib/python3.4/site-packages/```
 
+### PyCUDA
+Based off of the installation instructions in ```README_SETUP.txt```
+```
+./configure.py --python-exe=PATH_TO_ANACONDA_PYTHON
+sudo make
+sudo make install
+```
+
 # Useful Links
 ### Dual-Boot Post-Install Links
 * http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html
