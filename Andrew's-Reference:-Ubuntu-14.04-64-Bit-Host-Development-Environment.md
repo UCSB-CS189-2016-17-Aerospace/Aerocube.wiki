@@ -38,6 +38,8 @@ UILD_opencv_ximgproc=OFF -DBUILD_opencv_xobjdetect=OFF -DBUILD_opencv_xphoto=OFF
        * http://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory
    * https://devtalk.nvidia.com/default/topic/983098/jetson-tx1/opencv-3-1-with-usb-camera-support/
 * Configuring PyCharm
+* Possible dependencies of cryptography
+   * ```sudo apt-get install build-essential libssl-dev libffi-dev python-dev```
 
 ### Anaconda
 * Python and package manager (they have an opencv3!?)
