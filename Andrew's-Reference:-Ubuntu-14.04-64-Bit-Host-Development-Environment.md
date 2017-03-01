@@ -24,6 +24,7 @@
       * http://askubuntu.com/questions/588695/cant-install-libglew-dev-because-libcheese-and-libclutter-dont-have-the-requir
    * Checked off (in JetPack) VisionWorks Pack on Host; CUDA Toolkit for Ubuntu 14.04
 * OpenCV
+   * Dependencies: [script](https://github.com/milq/milq/blob/master/scripts/bash/install-opencv.sh)
    * ```mkdir build``` inside of opencv directory
    * ```cmake -DOPENCV_EXTRA_MODULES_PATH=/usr/local/lib/opencv_contrib/modules/ -DBUILD_opencv_bgsegm=OFF -DBUILD_opencv_bioinspired=OFF -DBUILD_opencv_ccalib=OFF -DBUILD_opencv_cnn_3dobj=OFF -DBUILD_opencv_contrib_worl
 d=OFF -DBUILD_opencv_cvv=OFF -DBUILD_opencv_datasets=OFF -DBUILD_opencv_dnn=OFF -DBUILD_opencv_dnns_easily_fooled=OFF -DBUILD_opencv_dpm=OFF -DBUILD_opencv_face=OFF -DBUILD_opencv_fuzzy=OFF -DBUILD_opencv_hdf=OFF
